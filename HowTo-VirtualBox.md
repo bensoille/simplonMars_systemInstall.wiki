@@ -51,7 +51,7 @@ Conformément à la configuration expliquée [dans ce paragraphe](https://github
 
 6. connectez-vous en ssh depuis le système hôte à la VM avec un `ssh simplon@192.168.56.101`    
 
-Vous aboutissez au stack suivant : 
+Vous aboutissez au stack suivant (avec une seule VM toutefois) : 
 ![Stack virtualbox](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackVBox.jpg)    
 
 A partir de maintenant, vous n'avez plus besoin de la fenêtre de la VM : vous pouvez faire un `exit` et remiser la fenêtre dans un coin.
