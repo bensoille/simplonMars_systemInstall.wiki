@@ -34,3 +34,54 @@ Zend Engine v2.6.0, Copyright (c) 1998-2016 Zend Technologies
     with Zend OPcache v7.0.6-dev, Copyright (c) 1999-2016, by Zend Technologies
     with Xdebug v2.2.5, Copyright (c) 2002-2014, by Derick Rethans
 ```
+
+## Installation du serveur de bases de données _MySQL_
+On installe MySQL simplement via _apt_ : 
+```bash
+sudo aptitude install mysql-server
+```
+Lors de l'installation, il demande (2fois) le mot de passe du root mysql ; mettez `simplon` pour vous en rappeler facilement.    
+L'installation devrait embarquer dans ses dépendances le paquet `php5-mysql`.
+
+Puis on vérifie que le service écoute bien sur le port standard de mysql, le 3306, grâce à `netstat` encore une fois : 
+```bash
+sudo netstat -tanpu | grep LISTEN
+```
+vous devriez y voir une ligne telle que : 
+```
+tcp        0      0 127.0.0.1:3306          0.0.0.0:*               LISTEN      12546/mysqld
+```
+
+A ce stade, vous devriez pouvoir vous connecter au service avec le client CLI installé automatiquement, en utiilisant l'utilisateur root et le mot de passe défini lors de l'installation ci-dessus : 
+```bash
+mysql -u root -p
+```
+Vous saisissez le mot de passe de root quand demandé, puis vous accédez au _shell_ mysql : 
+```
+$ mysql -u root -p
+Enter password: 
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 171810
+Server version: 5.5.53-0+deb8u1-log (Debian)
+
+Copyright (c) 2000, 2016, Oracle and/or its affiliates. All rights reserved.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> 
+```
+
+## Installation de _phpMyAdmin_
+On installe simplement le paquet via _apt_ , qui embarque toutes ses dépendances : 
+```bash
+sudo aptitude install phpmyadmin
+```
+Lors de l'installation, il demande s'il doit créer la base de données interne à phpMyAdmin. Répondez **Yes** puis donnez le mot de passe du root mysql (1 fois)    
+Puis donnez le mot de passe de l'user phpmyadmin qui sera autorisé à manipuler cette base de données (2 fois).    
+Je vous conseille de mettre `simplon` partout pour vous en souvenir. Sinon, **notez** les mots de passe saisis sur un papier !    
+
+A ce stade, vous devriez pouvoir accéder à votre phpMyAdmin **depuis le système hôte** avec votre navigateur préféré, à l'URL [http://192.168.56.101/phpmyadmin](http://192.168.56.101/phpmyadmin) . Loguez-vous avec `root` / `modDePasseDuRootDéfini` et manipulez, n'ayez pas peur.
