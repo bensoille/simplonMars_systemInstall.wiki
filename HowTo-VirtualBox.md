@@ -40,3 +40,8 @@ Conformément à la configuration expliquée [dans ce paragraphe](https://github
 
 4. démarrer la VM
     * choisissez la VM dans la liste, puis "démarrer"
+
+5. vérifier l'adresse IP de la carte 2
+    * loguez-vous dans la fenêtre de la VM avec simplon/simplon
+    * vérifiez l'adresse IP attachée à la carte réseau _eth1_ avec un `sudo ifconfig`
+    * si aucune carte _eth1_ dans le _ifconfig_, il faut ajouter la carte dans le fichier `/etc/network/interfaces` puis redémarrer le réseau avec `sudo service networking restart` pour allumer la carte réseau _eth1_
