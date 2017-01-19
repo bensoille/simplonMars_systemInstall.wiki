@@ -8,3 +8,6 @@ _PhpMyAdmin_ fournit une interface web très complète qui permet d'effectuer qu
 * ...    
 
 De plus, le principal intérêt de _phpMyAdmin_ pour les débutants, est que la requête correspondante s'affiche sur la page web à chaque action. Ceci permet de se familiariser TRES FACILEMENT à la syntaxe _SQL_
+
+## Les autres clients possibles
+_phpMyAdmin_ n'est qu'un client parmi tant d'autres, qui mermettent d'accéder au service _mysql_. Voir [ce paragraphe](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/wiki/MySQL#clients) pour une liste de clients possibles.
