@@ -7,4 +7,4 @@ On a besoin d'un langage de programmation côté serveur, on a choisi d'essayer 
 Nous allons utiliser _PHP_ via le module _apache_ idoine (si, si, idoine), et profiter de sa simplicité d'installation malgré ses pauvres performances générales. Pour en savoir plus, c'est ici : [http://php.net/manual/fr/security.apache.php](http://php.net/manual/fr/security.apache.php)
 
 ## La lib phpmysql
-On utilise aussi un _binding_ php <-> mysql , la documentation en ligne est abondante, notamment ici : [http://php.net/manual/en/mysqlinfo.library.choosing.php](http://php.net/manual/en/mysqlinfo.library.choosing.php)    
+On utilise aussi un _binding_ php <-> mysql , la documentation en ligne est abondante, notamment ici : [http://php.net/manual/en/mysqlinfo.library.choosing.php](http://php.net/manual/en/mysqlinfo.library.choosing.php) ou là : [https://dev.mysql.com/doc/apis-php/en/](https://dev.mysql.com/doc/apis-php/en/)    
