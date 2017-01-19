@@ -56,6 +56,7 @@ Conformément à la configuration expliquée [dans ce paragraphe](https://github
         iface eth1 inet dhcp
         ```
         * puis redémarrer le réseau avec `sudo service networking restart` pour allumer la carte réseau _eth1_. A ce stade eth1 devrait être visible dans le `ifconfig`, vraisemblablement à l'IP 192.168.56.101
+        * plus d'infos ici : [https://wiki.debian.org/NetworkConfiguration](https://wiki.debian.org/NetworkConfiguration)
 
 6. **connectez-vous en ssh** depuis le système hôte à la VM avec un `ssh simplon@192.168.56.101`    
 
