@@ -1,2 +1,2 @@
 # Le serveur de bases de données _MySQL_
-On a besoin de stocker et d'organiser des données, et éventuellement de mettre en relation ces données
+On a besoin de stocker et d'organiser des données, et éventuellement de mettre en relation ces données. Il existe énormément de documentation en ligne sur le sujet, à commencer par [http://dev.mysql.com/doc/refman/5.5/en/introduction.html](http://dev.mysql.com/doc/refman/5.5/en/introduction.html)
