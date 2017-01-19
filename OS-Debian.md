@@ -9,6 +9,8 @@ L'_OS_ fournit un certain nombre d'outils qu'on va utiliser pour notre installat
 
 ## _apt_ , la gestion des paquets
 Les logiciels sont distribués via des dépôts centralisés, on ne va pas télécharger chaque brique logicielle sur le site de l'éditeur.    
+_apt_ permet en outre de gérer les dépendances entre les paquets. Ainsi par exemple, lorsqu'on installe via `apt-get install` le paquet _Skype_, les librairies externes nécessaires (codecs audio, librairies réseau) sont aussi installées, automatiquement.    
+
 La documentation est abondante à ce sujet, notamment sur le wiki de _Debian_ : [https://wiki.debian.org/Apt](https://wiki.debian.org/Apt) .    
 
 En résumé, ce système permet de conserver une compatibilité totale entre les différents logiciels, puisque les _packages_ sont gérés par une communauté de développeurs obsédés par la **qualité**. _Debian_ préfère fournir des logiciels stables plutôt que de fournir au plus vite les nouvelles fonctionnalités (qui introduisent potentiellement des bugs).
