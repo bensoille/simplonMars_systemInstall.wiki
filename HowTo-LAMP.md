@@ -81,7 +81,7 @@ On installe simplement le paquet via _apt_ , qui embarque toutes ses dépendance
 sudo aptitude install phpmyadmin
 ```
 Lors de l'installation, il demande s'il doit créer la base de données interne à phpMyAdmin. Répondez **Yes** puis donnez le mot de passe du root mysql (1 fois)    
-Puis donnez le mot de passe de l'user phpmyadmin qui sera autorisé à manipuler cette base de données (2 fois).    
+Puis donnez le mot de passe de l'user `phpmyadmin` qui sera autorisé à manipuler cette base de données (2 fois).    
 Je vous conseille de mettre `simplon` partout pour vous en souvenir. Sinon, **notez** les mots de passe saisis sur un papier !    
 
 A ce stade, vous devriez pouvoir accéder à votre phpMyAdmin **depuis le système hôte** avec votre navigateur préféré, à l'URL [http://192.168.56.101/phpmyadmin](http://192.168.56.101/phpmyadmin) . Loguez-vous avec `root` / `modDePasseDuRootDéfini` et manipulez, n'ayez pas peur.
