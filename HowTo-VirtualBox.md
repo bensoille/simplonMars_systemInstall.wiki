@@ -45,3 +45,6 @@ Conformément à la configuration expliquée [dans ce paragraphe](https://github
     * loguez-vous dans la fenêtre de la VM avec simplon/simplon
     * vérifiez l'adresse IP attachée à la carte réseau _eth1_ avec un `sudo ifconfig`
     * si aucune carte _eth1_ dans le _ifconfig_, il faut ajouter la carte dans le fichier `/etc/network/interfaces` puis redémarrer le réseau avec `sudo service networking restart` pour allumer la carte réseau _eth1_
+    * connectez-vous en ssh depuis le système hôte à la VM avec un `ssh simplon@192.168.56.101`
+
+A partir de maintenant, vous n'avez plus besoin de la fenêtre de la VM : vous pouvez faire un `exit` et remiser la fenêtre dans un coin.
