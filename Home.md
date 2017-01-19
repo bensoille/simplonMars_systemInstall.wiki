@@ -10,3 +10,5 @@ Notre choix de technos s'est porté vers le _stack LAMP_, dans la mesure où :
     * d'un service de bases de données (MySQL)
     * d'une interface graphique pour la gestion/manipulation des bases de données (PhpMyAdmin)
 * l'installation est TRES rapide et facile, puisque tout automatique grâce à _apt_
+
+Ce stack logiciel sera installé sur un _OS Debian8_, au seib d'une _VM_ montée dans _VirtualBox_
