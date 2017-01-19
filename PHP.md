@@ -7,4 +7,6 @@ Nous allons utiliser _PHP_ via le module _apache_ idoine (si, si, idoine), et pr
 ## La lib phpmysql
 On utilise aussi un _binding_ php <-> mysql , la documentation en ligne est abondante, notamment ici : [http://php.net/manual/en/mysqlinfo.library.choosing.php](http://php.net/manual/en/mysqlinfo.library.choosing.php)    
 
-Notez que ces modules sont installés automatiquement par la méthode automatique (grâce à _apt_)
+
+
+**Notez que ces modules sont installés automatiquement par la méthode automatique (grâce à _apt_)**
