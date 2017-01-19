@@ -3,7 +3,8 @@ On installe notre _stack LAMP_ dans une _VM_, ce qui permet de :
 * installer tous les _packages_ dans un conteneur hermétique, sans impacter son poste de travail
 * développer et tester son appli dans les conditions réelles (versions de packages, etc...)
 * cloner à l'envi les VMs pour tester des choses
-* démarrer de multiples instances et ainsi construire un _cluster_, ou un _cloud_    
+* démarrer de multiples instances et ainsi construire un _cluster_, ou un _cloud_
+* modifier les _VMs_ pour ajuster la RAM, le CPU, ... alloués    
 
 On a choisi _virtualbox_ pour sa facilité d'utilisation. La documentation est abondante, notamment sur le site de l'éditeur, et en français PDF : [http://download.virtualbox.org/virtualbox/UserManual_fr_FR.pdf](http://download.virtualbox.org/virtualbox/UserManual_fr_FR.pdf)    
 
