@@ -16,3 +16,14 @@ NOTE : vous pourriez avoir des problèmes à cause de l'_UEFI_ (cannot find kern
 La _VM_ est fournie, il s'agit d'un [[Debian 8|OS Debian]] préinstallé dans un fichier _.vdi_, qui est le format de conteneur par défaut d'une _VM_ virtualbox.    
 Il faut l'ajouter à l'hyperviseur, via le menu "machine" -> "ajouter". Vous lui donnez le fichier _.vbox_ qui se trouve à côté du gros fichier _.vdi_ (ce fichier _.vbox_ contient les réglages de la _VM_, pas ses données)    
 
+Conformément à la configuration expliquée [dans ce paragraphe](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/wiki/VirtualBox#la-configuration-r%C3%A9seau-des-vms), on va : 
+1. créer un réseau virtuel _host only_ dans l'hyperviseur
+    * menu "fichier" -> "préférences" de l'hyperviseur virtualbox
+    * onglet "réseau" à gauche de la fenêtre de dialogue
+    * onglet "Réseau hôte uniquement"
+    * cliquer le petit plus vert à droite de la liste
+    * vous avez maintenant une ligne _vboxnet0_ dans la liste
+    * cliquez OK pour enregistrer et fermer la feneêtre de dialogue
+2. attribuer 2 interfaces réseau à notre _VM_, dont l'une sera attachée à ce réseau virtuel
+ 
+
