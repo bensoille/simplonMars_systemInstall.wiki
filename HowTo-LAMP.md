@@ -16,7 +16,9 @@ A ce stade, vous devriez y voir une ligne telle que :
 ```
 tcp        0      0 0.0.0.0:80            0.0.0.0:*               LISTEN      8959/apache2
 ```
-Si c'est le cas, supaire, vous avez un serveur web qui fonctionne, vous pouvez y accéder avec votre navigateur web **depuis le système hôte** à l'URL [http://192.168.56.101](http://192.168.56.101) , pour y voir la page par défaut de apache sur debian.
+Si c'est le cas, supaire, vous avez un serveur web qui fonctionne, vous pouvez y accéder avec votre navigateur web **depuis le système hôte** à l'URL [http://192.168.56.101](http://192.168.56.101) , pour y voir la page par défaut de apache sur debian.    
+Vous aboutissez à ce stack logiciel à ce stade : 
+![stack with apache](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackLAMP-apache.jpg)
 
 ## Installation du langage côté serveur _PHP_
 On installe simplement PHP via _apt_ : 
@@ -34,6 +36,8 @@ Zend Engine v2.6.0, Copyright (c) 1998-2016 Zend Technologies
     with Zend OPcache v7.0.6-dev, Copyright (c) 1999-2016, by Zend Technologies
     with Xdebug v2.2.5, Copyright (c) 2002-2014, by Derick Rethans
 ```
+Vous aboutissez à ce stack logiciel à ce stade : 
+![stack with apache and php](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackLAMP-apachephp.jpg)
 
 ## Installation du serveur de bases de données _MySQL_
 On installe MySQL simplement via _apt_ : 
@@ -74,6 +78,8 @@ Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
 
 mysql> 
 ```
+Vous aboutissez à ce stack logiciel à ce stade : 
+![stack with apache php mysql](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackLAMP-apachephpmysql.jpg)
 
 ## Installation de _phpMyAdmin_
 On installe simplement le paquet via _apt_ , qui embarque toutes ses dépendances : 
@@ -84,4 +90,11 @@ Lors de l'installation, il demande s'il doit créer la base de données interne 
 Puis donnez le mot de passe de l'user `phpmyadmin` qui sera autorisé à manipuler cette base de données (2 fois).    
 Je vous conseille de mettre `simplon` partout pour vous en souvenir. Sinon, **notez** les mots de passe saisis sur un papier !    
 
-A ce stade, vous devriez pouvoir accéder à votre phpMyAdmin **depuis le système hôte** avec votre navigateur préféré, à l'URL [http://192.168.56.101/phpmyadmin](http://192.168.56.101/phpmyadmin) . Loguez-vous avec `root` / `modDePasseDuRootDéfini` et manipulez, n'ayez pas peur.
+A ce stade, vous devriez pouvoir accéder à votre phpMyAdmin **depuis le système hôte** avec votre navigateur préféré, à l'URL [http://192.168.56.101/phpmyadmin](http://192.168.56.101/phpmyadmin) . Loguez-vous avec `root` / `modDePasseDuRootDéfini` et manipulez, n'ayez pas peur.    
+
+Vous aboutissez à ce stack logiciel à ce stade : 
+![stack with apache php mysql phpmyadmin](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackLAMP-apachephpmysqlphpmyadmin.jpg)
+
+
+## Création des _virtual hosts_ dans apache
+Voir le [HowTo dédié|HowTo VHosts]]
