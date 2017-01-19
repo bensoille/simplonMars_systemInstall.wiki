@@ -8,4 +8,4 @@ On y accède nativement avec un client mysql, qui est fourni lors de l'installat
 
 On va installer _phpmyadmin_ dans notre _stack LAMP_, qui est un autre client mysql. Celui-là utilise _PHP_ et ses bindings (libphpmysql) pour fournir une interface de gestion complète    
 
-On peu citer d'autres clients mysql, comme notamment [MySQL WorkBench](https://dev.mysql.com/downloads/workbench/) (édité par Oracle), [sequelPro](http://www.sequelpro.com/) (macos), [Valentina Studio](http://valentina-db.com/en/valentina-studio-overview), et bien d'autres. Voir par exemple [cette liste](https://www.quora.com/What-is-the-best-MySQL-client-for-Mac-OS-X-or-Windows)
+On peut citer d'autres clients mysql, comme notamment [MySQL WorkBench](https://dev.mysql.com/downloads/workbench/) (édité par Oracle), [sequelPro](http://www.sequelpro.com/) (macos), [Valentina Studio](http://valentina-db.com/en/valentina-studio-overview), et bien d'autres. Voir par exemple [cette liste](https://www.quora.com/What-is-the-best-MySQL-client-for-Mac-OS-X-or-Windows)
