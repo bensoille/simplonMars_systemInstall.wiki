@@ -29,3 +29,4 @@ Dans la terminologie, on distingue :
 ## How To
 [[Une procédure détaillée de l'installation de VirtualBox sur le système hôte|HowTo VirtualBox]]    
 [[Une procédure détaillée de l'installation du stack LAMP|HowTo LAMP]]
+[[Une procédure détaillée pour la création de virtual hosts dans apache|HowTo VHosts]]
