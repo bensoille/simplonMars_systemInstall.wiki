@@ -3,4 +3,9 @@ On a besoin de stocker et d'organiser des données, et éventuellement de mettre
 
 Il existe énormément de documentation en ligne sur le sujet, à commencer par [http://dev.mysql.com/doc/refman/5.5/en/introduction.html](http://dev.mysql.com/doc/refman/5.5/en/introduction.html)    
 
-On y accède nativement avec un client mysql, qui est fourni lors de l'installation du serveur. Voyez [ici pour plus de détails](http://dev.mysql.com/doc/refman/5.5/en/tutorial.html)
+## Clients
+On y accède nativement avec un client mysql, qui est fourni lors de l'installation du serveur. Voyez [ici pour plus de détails](http://dev.mysql.com/doc/refman/5.5/en/tutorial.html)    
+
+On va installer _phpmyadmin_ dans notre _stack LAMP_, qui est un autre client mysql. Celui-là utilise _PHP_ et ses bindings (libphpmysql) pour fournir une interface de gestion complète    
+
+On peu citer d'autres clients mysql, comme notamment [MySQL WorkBench](https://dev.mysql.com/downloads/workbench/) (édité par Oracle), [sequelPro](http://www.sequelpro.com/) (macos), [Valentina Studio](http://valentina-db.com/en/valentina-studio-overview), et bien d'autres
