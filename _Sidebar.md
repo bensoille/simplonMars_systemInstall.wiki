@@ -5,3 +5,6 @@
 * [[Le serveur de DB MySQL|MySQL]]
 * [[Le langage côté serveur PHP|PHP]]
 * [[L'interface de gestion MySQL PhpMyAdmin|PhpMyAdmin]]
+* How To
+    * [[Installer virtualbox|HowTo VirtualBox]]
+    * [[Installer le stack LAMP|HowTo LAMP]]
