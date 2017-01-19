@@ -6,6 +6,8 @@ L'installation se fait automatiquement via _apt_ :
 sudo apt-get install virtualbox
 ```
 
-A l'issue de l'installation, vous devriez pouvoir démarre l'hyperviseur : 
+A l'issue de l'installation, vous devriez pouvoir démarrer l'hyperviseur : 
 * soit par le lanceur/icone qui peut se trouver dans vos applications
-* soit en console, avec un `virtualbox &`
+* soit en console, avec un `virtualbox &`    
+
+NOTE : vous pourriez avoir des problèmes à cause de l'_UEFI_ (cannot find kernel module)  ([voir ici](https://forums.virtualbox.org/viewtopic.php?f=7&t=77363&start=15)) ou bien parce que le _VT-x_ n'est pas activé dans votre _BIOS_ ([voir ici](http://druss.co/2015/06/fix-vt-x-is-not-available-verr_vmx_no_vmx-in-virtualbox/))
