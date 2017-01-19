@@ -4,3 +4,4 @@
 * [[Le serveur web apache2|Serveur Web apache2]]
 * [[Le serveur de DB MySQL|MySQL]]
 * [[Le langage côté serveur PHP|PHP]]
+* [[L'interface de gestion MySQL PhpMyAdmin|PhpMyAdmin]]
