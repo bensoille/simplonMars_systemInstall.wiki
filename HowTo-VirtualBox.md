@@ -50,12 +50,12 @@ Conformément à la configuration expliquée [dans ce paragraphe](https://github
     * **si aucune carte _eth1_** dans le _ifconfig_: 
         * il faut ajouter la carte dans le fichier `/etc/network/interfaces`. Ce fichier doit contenir : 
         ```
-        auto eth0
-        iface eth0 inet dhcp
-        auto eth1
-        iface eth1 inet dhcp
+            auto eth0
+            iface eth0 inet dhcp
+            auto eth1
+            iface eth1 inet dhcp
         ```
-        plus d'infos ici : [https://wiki.debian.org/NetworkConfiguration](https://wiki.debian.org/NetworkConfiguration)
+            plus d'infos ici : [https://wiki.debian.org/NetworkConfiguration](https://wiki.debian.org/NetworkConfiguration)
         * puis redémarrer le réseau avec `sudo service networking restart` pour allumer la carte réseau _eth1_. A ce stade eth1 devrait être visible dans le `ifconfig`, vraisemblablement à l'IP 192.168.56.101    
 
 6. **connectez-vous en ssh** depuis le système hôte à la VM avec un `ssh simplon@192.168.56.101`    
