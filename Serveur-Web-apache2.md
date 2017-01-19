@@ -20,4 +20,31 @@ Et puis on ajoute / supprime / active / désactive très facilement des _hôtes 
 Le serveur web DOIT permettre d'héberger plusieurs sites sur le même serveur physique. Ces différents sites (on appelle ça des _vhosts_ dans apache) seront accédés par des adresses / URL différentes.    
 Un peu comme dans le monde réel, quoi :)    
 
+On configure des vhosts dans des fichiers de configuration qui se trouvent dans `/etc/apache2/sites-available/`. Ce sont des fichiers texte, dans lesquels on inscrit les détails de chaque site/_virtual host_. Un exemple de fichier `/etc/apache2/sites-available/simplonsandbox1.local` : 
+```apache
+<VirtualHost *:80>
+    ServerName simplonsandbox1.local
+    ServerAdmin webmaster@localhost
+    DocumentRoot /var/www/simplon1
+
+    ErrorLog ${APACHE_LOG_DIR}/simplonsandbox1.local.error.log
+    CustomLog ${APACHE_LOG_DIR}/simplonsandbox1.local.access.log combined
+</VirtualHost>
+```
+Il s'agit ici de la configuration minimale d'un _virtual host_ dans apache, la documentation est abondante sur le sujet; vous pouvez commencer par la lecture de [quelques exemples ici](https://httpd.apache.org/docs/2.4/vhosts/examples.html) pour vous rendre compte des possibilités de configuration.    
+
+Notez ici la valeur de `ServerName`. **C'est cette valeur qui va permettre à apache de router les requêtes entrantes vers le bon _vhost_**.    
+
+Lors de son démarrage, apache lit chaque fichier de configuration des vhosts présents dans `/etc/apache2/sites-enable/` (les _vhosts_ qui ont été préalablement activés avec `sudo a2ensite vhostname`)    
+Puis apache attend les requêtes _http_ entrantes, en écoutant sur le port 80 notamment (par défaut, modifiable dans `/etc/apache2/ports.conf`)    
+
+### A chaque requête entrante
+A chaque fois qu'un utilisateur accède au serveur web (via son IP, après résolution DNS) avec son navigateur, le serveur apache "examine" les valeurs des headers _htttp_.    
+Ci-dessous la capture d'écran du _developer tools_ de chrome, qui affiche le détail des _request headers_. Ce sont des valeurs qui sont envoyées à chaque requête qui part du navigateur du client, et qui permettent de transiter des informations d'état, notamment. La documentation est abondante sur le sujet, notamment [https://openclassrooms.com/courses/les-requetes-http](https://openclassrooms.com/courses/les-requetes-http)    
+
+![Screenshot developer tools describing request headers](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/Screenshot_header_http.png)     
+
+Le hader utile ici est le header **Host** . Cette valeur est examinée par apache avant toute chose, et : 
+* si le domaine fait partie des `ServerName` configurés dans les _virtual hosts_, la requête est routée vers ce _virtual host_
+* sinon, c'est le site _default_ qui joue éventuellement le rôle de _catchall_ (si ce _vhost default_ est activé)
 
