@@ -39,7 +39,7 @@ Lors de son démarrage, apache lit chaque fichier de configuration des vhosts pr
 Puis apache attend les requêtes _http_ entrantes, en écoutant sur le port 80 notamment (par défaut, modifiable dans `/etc/apache2/ports.conf`)    
 
 ### A chaque requête entrante
-A chaque fois qu'un utilisateur accède au serveur web (via son IP, après résolution DNS) avec son navigateur, le serveur apache "examine" les valeurs des headers _htttp_.    
+A chaque fois qu'un utilisateur accède au serveur web ([via son IP, après résolution DNS](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/wiki/HowTo-VHosts#la-r%C3%A9solution-de-nom--le-dns-le-fichier-etchosts)) avec son navigateur, le serveur apache "examine" les valeurs des headers _htttp_.    
 Ci-dessous la capture d'écran du _developer tools_ de chrome, qui affiche le détail des _request headers_. Ce sont des valeurs qui sont envoyées à chaque requête qui part du navigateur du client, et qui permettent de transiter des informations d'état, notamment. La documentation est abondante sur le sujet, notamment [https://openclassrooms.com/courses/les-requetes-http](https://openclassrooms.com/courses/les-requetes-http)    
 
 ![Screenshot developer tools describing request headers](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/Screenshot_header_http.png)     
