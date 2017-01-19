@@ -15,7 +15,7 @@ Notre choix de technos s'est porté vers le _stack LAMP_, dans la mesure où :
 Ce stack logiciel sera installé sur un _OS **[[Debian 8|OS Debian]]**_, au sein d'une _VM_ montée dans _**VirtualBox**_. Cette architecture est typique de ce qu'on appelle aujourd'hui le _cloud_
 
 ## La virtualisation
-Le stack logiciel décrit ci-dessus va être installé à l'intérieur d'un conteneur hermétique, qu'on appelle une machine virtuelle. Cette _VM_ se comporte comme un ordinateur physique sur lequel on aurait installé un _OS_ (windaube, Linux, BSD, solaris, MacOS, ...). La _VM_ est gérée par un _hyperviseur_, on a choisi **VirtualBox**    
+Le stack logiciel décrit ci-dessus va être installé à l'intérieur d'un conteneur hermétique, qu'on appelle une machine virtuelle. Cette _VM_ se comporte comme un ordinateur physique sur lequel on aurait installé un _OS_ (windaube, Linux, BSD, solaris, MacOS, ...). La _VM_ est gérée par un _hyperviseur_, on a choisi **[[virtualbox|VirtualBox]]**    
  
 Cette _VM_ sera gérée et démarrée par _virtualbox_ dans une simple fenêtre sur la machine hôte.
 On crée autant de _VMs_ que nécessaire (dans la limite de la _RAM_ de la machine hôte).    
