@@ -1,5 +1,5 @@
 [[Home|home]]
 * [[L'OS Debian|OS Debian]]
-* [[La virtualisation|VirtualBox]]
-* [[Le serveur web|Serveur Web apache2]]
-* [[PHP|PHP]]
+* [[La virtualisation virtualbox|VirtualBox]]
+* [[Le serveur web apache2|Serveur Web apache2]]
+* [[Le langage côté serveur PHP|PHP]]
