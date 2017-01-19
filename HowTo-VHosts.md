@@ -60,6 +60,16 @@ sudo mkdir /var/www/simplon2
 sudo chown -R www-data.www-data /var/www/simplon1
 sudo chown -R www-data.www-data /var/www/simplon1
 ```
+* **puis on ouvre les droits en 775**
+```bash
+sudo chmod -R 775 /var/www/simplon1
+sudo chmod -R 775 /var/www/simplon1
+```
+* **puis on ajoute l'user `simplon` au groue `www-data`**
+De cette manière l'user simplon pourra se servir des fichiers comme il veut
+```bash
+sudo adduser simplon www-data
+```
 
 ## Activation des vhosts
 On active les sites configurés comme vhosts ;
