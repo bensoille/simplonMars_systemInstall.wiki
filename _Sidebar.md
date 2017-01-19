@@ -1,3 +1,3 @@
 [[Home|home]]
 * [[L'OS _Debian_|OS Debian]]
-* [[Le serveur web|Le Serveur Web apache2]]
+* [[Le serveur web|Serveur Web apache2]]
