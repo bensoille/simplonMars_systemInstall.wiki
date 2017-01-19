@@ -7,7 +7,7 @@ Notre choix de technos s'est porté vers le _stack LAMP_, dans la mesure où :
 * c'est un _stack_ très répandu dans l'industrie
 * on dispose via ce _stack_ : 
     * d'un service _web_ (**[[apache2|Serveur Web apache2]]**)
-    * d'un langage de programmation côté serveur (**PHP**)
+    * d'un langage de programmation côté serveur (**[[PHP|PHP]]**)
     * d'un service de bases de données (**MySQL**)
     * d'une interface graphique pour la gestion/manipulation des bases de données (**PhpMyAdmin**)
 * l'installation est TRES rapide et facile, puisque tout est automatique grâce à _apt_
