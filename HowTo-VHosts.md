@@ -5,3 +5,12 @@ On va s'attacher dans ce HowTo à créer 2 nouveaux virtual hosts dans apache, a
 * [http://simplonsandbox1.local](http://simplonsandbox1.local)
 * [http://simplonsandbox2.local](http://simplonsandbox2.local)
 
+## La résolution de nom : le _DNS_, le fichier `/etc/hosts`
+
+## Désactiver le site `000-default`
+
+## Création des vhosts
+
+## Activation des vhosts
+
+## Redémarrage apache
