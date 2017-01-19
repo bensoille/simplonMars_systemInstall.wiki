@@ -24,4 +24,7 @@ Dans la terminologie, on distingue :
 * le système **hôte** ; c'est votre machine, sur laquelle vous installez _virtualbox_ et grâce auquel vous démarrez les _systèmes virtuels_ ; probablement _ubuntu_ 
 * les systèmes **virtuels** qui sont démarrés dans des fenêtres du système hôte ; c'est le système sur lequel on va monter notre _stack LAMP_ ; Debian 8    
 
-![Virtualbox Stack schema](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackVBox.jpg)
+![Virtualbox Stack schema](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackVBox.jpg)    
+
+## How To
+Une procédure détaillée de l'installation du _stack LAMP_
