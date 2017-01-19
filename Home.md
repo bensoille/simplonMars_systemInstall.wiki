@@ -12,4 +12,16 @@ Notre choix de technos s'est porté vers le _stack LAMP_, dans la mesure où :
     * d'une interface graphique pour la gestion/manipulation des bases de données (**PhpMyAdmin**)
 * l'installation est TRES rapide et facile, puisque tout est automatique grâce à _apt_
 ![Schéma stack cible complet](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/raw/master/images/schemaStackLAMP.jpg)
-Ce stack logiciel sera installé sur un _OS **[[Debian 8|OS Debian]]**_, au sein d'une _VM_ montée dans _**VirtualBox**_
+Ce stack logiciel sera installé sur un _OS **[[Debian 8|OS Debian]]**_, au sein d'une _VM_ montée dans _**VirtualBox**_. Cette architecture est typique de ce qu'on appelle aujourd'hui le _cloud_
+
+## La virtualisation
+Le stack logiciel décrit ci-dessus va être installé à l'intérieur d'un conteneur hermétique, qu'on appelle une machine virtuelle. Cette _VM_ se comporte comme un ordinateur physique sur lequel on aurait installé un _OS_ (windaube, Linux, BSD, solaris, MacOS, ...). La _VM_ est gérée par un _hyperviseur_, on a choisi **VirtualBox**    
+ 
+Cette _VM_ sera gérée et démarrée par _virtualbox_ dans une simple fenêtre sur la machine hôte.
+On crée autant de _VMs_ que nécessaire (dans la limite de la _RAM_ de la machine hôte).    
+
+Dans la terminologie, on distingue : 
+* le système **hôte** ; c'est votre machine, sur laquelle vous installez _virtualbox_ et grâce auquel vous démarrez les _systèmes virtuels_ ; probablement _ubuntu_ 
+* les systèmes **virtuels** qui sont démarrés dans des fenêtres du système hôte ; c'est le système sur lequel on va monter notre _stack LAMP_ ; Debian 8    
+
+![Virtualbox Stack schema](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackVBox.jpg)
