@@ -10,7 +10,10 @@ A l'issue de l'installation, vous devriez pouvoir démarrer l'hyperviseur :
 * soit par le lanceur/icone qui peut se trouver dans vos applications
 * soit en console, avec un `virtualbox &`    
 
-NOTE : vous pourriez avoir des problèmes à cause de l'_UEFI_ (cannot find kernel module)  ([voir ici](https://forums.virtualbox.org/viewtopic.php?f=7&t=77363&start=15)) ou bien parce que le _VT-x_ n'est pas activé dans votre _BIOS_ ([voir ici](http://druss.co/2015/06/fix-vt-x-is-not-available-verr_vmx_no_vmx-in-virtualbox/))
+NOTE : vous pourriez avoir des problèmes à cause de l'_UEFI_ (cannot find kernel module)  ([voir ici](https://forums.virtualbox.org/viewtopic.php?f=7&t=77363&start=15)) ou bien parce que le _VT-x_ n'est pas activé dans votre _BIOS_ ([voir ici](http://druss.co/2015/06/fix-vt-x-is-not-available-verr_vmx_no_vmx-in-virtualbox/))    
+
+Vous aboutissez au stack suivant : 
+![Stack virtualbox only no VM](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackVBoxOnly.jpg)    
 
 ## La Machine Virtuelle
 La _VM_ est fournie, il s'agit d'un [[Debian 8|OS Debian]] préinstallé dans un fichier _.vdi_, qui est le format de conteneur par défaut d'une _VM_ virtualbox.    
@@ -46,7 +49,10 @@ Conformément à la configuration expliquée [dans ce paragraphe](https://github
     * vérifiez l'adresse IP attachée à la carte réseau _eth1_ avec un `sudo ifconfig`
     * si aucune carte _eth1_ dans le _ifconfig_, il faut ajouter la carte dans le fichier `/etc/network/interfaces` puis redémarrer le réseau avec `sudo service networking restart` pour allumer la carte réseau _eth1_
 
-6. connectez-vous en ssh depuis le système hôte à la VM avec un `ssh simplon@192.168.56.101`
+6. connectez-vous en ssh depuis le système hôte à la VM avec un `ssh simplon@192.168.56.101`    
+
+Vous aboutissez au stack suivant : 
+![Stack virtualbox](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackVBox.jpg)    
 
 A partir de maintenant, vous n'avez plus besoin de la fenêtre de la VM : vous pouvez faire un `exit` et remiser la fenêtre dans un coin.
 **Enjoy**
