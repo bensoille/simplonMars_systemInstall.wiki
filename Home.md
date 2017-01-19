@@ -12,4 +12,4 @@ Notre choix de technos s'est porté vers le _stack LAMP_, dans la mesure où :
     * d'une interface graphique pour la gestion/manipulation des bases de données (**PhpMyAdmin**)
 * l'installation est TRES rapide et facile, puisque tout est automatique grâce à _apt_
 ![Schéma stack cible complet](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/raw/master/images/schemaStackLAMP.jpg)
-Ce stack logiciel sera installé sur un _OS **Debian8**_, au sein d'une _VM_ montée dans _**VirtualBox**_
+Ce stack logiciel sera installé sur un _OS **[[Debian 8|OS Debian]]**_, au sein d'une _VM_ montée dans _**VirtualBox**_
