@@ -106,4 +106,8 @@ echo 'sur le vhost simplon2' ;
 * [http://simplonsandbox1.local](http://simplonsandbox1.local)    
 * [http://simplonsandbox2.local](http://simplonsandbox2.local)
 * [http://simplonsandbox1.local/phpmyadmin](http://simplonsandbox1.local/phpmyadmin)    
-* [http://simplonsandbox2.local/phpmyadmin](http://simplonsandbox2.local/phpmyadmin)    
+* [http://simplonsandbox2.local/phpmyadmin](http://simplonsandbox2.local/phpmyadmin)     
+
+## La réécriture d'URL
+Voir le [[How To dédié|HowTo URLrewriting]].    
+
