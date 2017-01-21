@@ -1,6 +1,6 @@
 # Proposer de jolies adresses pour vos pages
 ## Le principe, les expressions régulières
-Il serait trop long d'expliquer le principe ici, je donne quelques liens dans le [[paragraphe dédié|Serveur-Web-apache2##les-expressions-régulières]].    
+Il serait trop long d'expliquer le principe ici, je donne quelques liens dans le [[paragraphe dédié|Serveur-Web-apache2#la-réécriture-durl]].    
 C'est cette technique d'expressions régulières qui va être utilisée pour configurer nos jolies urls, il est nécessaire d'avoir un peu de connaissance sur le sujet pour poursuivre ce How To    
 
 ## Activer le module apache mod_rewrite
