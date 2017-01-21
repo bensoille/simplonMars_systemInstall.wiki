@@ -49,7 +49,7 @@ Le hader utile ici est le header **Host** . Cette valeur est examinée par apach
 * sinon, c'est le site _default_ qui joue éventuellement le rôle de _catchall_ (si ce _vhost default_ est activé)    
 
 ## La réécriture d'URL
-Apache fournit un module (qui n'est pas forcément chargé par défaut) qui permet d' "inventer" des jolies URLs virtuelles.    
+Apache fournit un module (qui n'est pas forcément chargé par défaut) qui permet d' "inventer" des jolies URLs virtuelles. La doc (joufflue) est ici, pour les plus téméraires : [http://httpd.apache.org/docs/current/mod/mod_rewrite.html](http://httpd.apache.org/docs/current/mod/mod_rewrite.html)    
 L'intérêt de cette technique est multiple, à tel point que cette technique est devenue un standard dans le monde du web.    
 En effet, elle permet notamment :    
 * un excellent référencement naturel, pour peu qu'on construise des URLs sémantiquement bien pensées    
