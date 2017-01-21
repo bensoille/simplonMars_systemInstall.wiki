@@ -58,7 +58,7 @@ En effet, elle permet notamment :
 * ...    
 La documentation est abondante : [d'un point de vue marketing](http://www.beeseen.com/blog/tips-and-advice/seo-tips-and-advice/seo-url-rewriting-dynamic-urls/comment-page-1), et [quelques conseils](https://moz.com/blog/15-seo-best-practices-for-structuring-urls), pour se mettre sur la voie.    
 
-**Ce modue _rewrite_ doit être activé avant toute chose**, et apache doit être configuré pour autoriser les opérations de réécriture. Voir le HowTo dédié.    
+**Ce modue _rewrite_ doit être activé avant toute chose**, et apache doit être configuré pour autoriser les opérations de réécriture. Voir le [[HowTo dédié|HowTo URLrewriting]].    
 
 ### Le fichier _.htaccess_
 La documentation est abondante sur le sujet, notamment sur le site web de _apache httpd_ : [http://httpd.apache.org/docs/current/howto/htaccess.html](http://httpd.apache.org/docs/current/howto/htaccess.html)
