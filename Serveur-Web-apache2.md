@@ -65,3 +65,12 @@ La documentation est abondante : [d'un point de vue marketing](http://www.beesee
 La documentation est abondante sur le sujet, notamment sur le site web de _apache httpd_ : [http://httpd.apache.org/docs/current/howto/htaccess.html](http://httpd.apache.org/docs/current/howto/htaccess.html)
     
 On peut reconfigurer spécifiquement le comportement d'apache, dossier par dossier. Il suffit de poser un fichier _.htaccess_ dans un dossier, pour que les accès web aux fichiers présents dans ce dossier soient modifiés.    
+
+Parmi d'autres choses, on peut configurer dans un _.htacess_ la réécriture d'URL. Ceci utilise des techniques d'**expressions régulières**.    
+
+### Les expressions régulières
+Cette technique est extrêmement utilisée dans tous les langages de programmation, , et la documentation est TRES abondante : **[une bonne introduction sur openclassrooms](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql/les-expressions-regulieres-partie-1-2)**, [une appli en ligne pour tester vos regexps](https://regex101.com/), [la liste est longue sur google...](https://www.google.fr/search?q=expressions+regulieres)    
+On peut aussi jeter un oeil là : [le rewrite expliqué avec précision](https://httpd.apache.org/docs/trunk/fr/rewrite/intro.html#rewriterule)
+
+### Les références arrière, back references
+Un peu de documentation ici [https://httpd.apache.org/docs/trunk/fr/rewrite/intro.html#regex](https://httpd.apache.org/docs/trunk/fr/rewrite/intro.html#regex)
