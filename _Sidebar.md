@@ -6,6 +6,7 @@
     * [[La réécriture d'URL|Serveur Web apache2#la-réécriture-durl]]
 * [[Le serveur de DB MySQL|MySQL]]
 * [[Le langage côté serveur PHP|PHP]]
+    * [[Les variables superglobales|PHP#les-variables-superglobales]]
 * [[L'interface de gestion MySQL PhpMyAdmin|PhpMyAdmin]]
 * **How To**
     * [[Installer virtualbox|HowTo VirtualBox]]
