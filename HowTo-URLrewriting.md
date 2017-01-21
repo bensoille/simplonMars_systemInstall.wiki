@@ -46,7 +46,7 @@ sudo service apache2 restart
 ```
 On peut maintenant profiter des fonctionnalités, et écrire notre fichier _.htaccess_    
 
-### Ecrire notre premier script PHP
+## Ecrire notre premier script PHP
 On place un script PHP _displayheaders.php_ sur le root de notre premiet _vhost_, par exemple le _vhost_ [simplonsandbox1.local](http://simplonsandbox1.local) créé dans le [[How To dédié|HowTo VHosts]]   
 
 Le _DocumentRoot_ étant positionné sur _/var/www/simplon1_ , on édite le fichier _/var/www/simplon1/displayheaders.php_ : 
