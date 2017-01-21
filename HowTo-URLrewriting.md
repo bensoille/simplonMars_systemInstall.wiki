@@ -1,6 +1,6 @@
 # Proposer de jolies adresses pour vos pages
 ## Le principe, les expressions régulières
-Il serait trop long d'expliquer le principe ici, je donne quelques liens dans le [[paragraphe dédié|les-expressions-régulières]].    
+Il serait trop long d'expliquer le principe ici, je donne quelques liens dans le [[paragraphe dédié|Serveur-Web-apache2##les-expressions-régulières]].    
 C'est cette technique qui va être utilisée pour configurer nos jolies urls, il est nécessaire d'avoir un peu de connaissance sur le sujet pour poursuivre ce How To    
 
 ## Activer le module apache mod_rewrite
@@ -39,7 +39,44 @@ On édite le fichier _/etc/apache2/apache2.conf_ vers la ligne 155 (pour la dist
 
 ```
 
+## Redémarrer apache
+On redémarre le service pour charger toutes nos modifications : 
+```bash
+sudo service apache2 restart
+```
+On peut maintenant profiter des fonctionnalités, et écrire notre fichier _.htaccess_    
+
+### Ecrire notre premier script PHP
+On place un script PHP _displayheaders.php_ sur le root de notre premiet _vhost_, par exemple le _vhost_ [simplonsandbox1.local](http://simplonsandbox1.local) créé dans le [[How To dédié|HowTo VHosts]]   
+
+Le _DocumentRoot_ étant positionné sur _/var/www/simplon1_ , on édite le fichier _/var/www/simplon1/.htaccess_ : 
+```bash
+sudo pico /var/www/simplon1/displayheaders.php
+```
+qui contient : 
+```php
+<html><body>
+  <pre>
+    <?php
+        print_r($_SERVER) ;
+    ?>
+  </pre>
+</body></html>
+```
+Et on vérifie que les valeurs de la variable PHP _$\_SERVER_ s'affichent sur la page en pointant le navigateur **du système hôte** vers l'URL [http://simplonsandbox1.local/displayheaders.php](http://simplonsandbox1.local/displayheaders.php)
 
 ## Ecrire un fichier .htaccess
-## Redémarrer apache
+On va placer un fichier _.htaccess_ sur le root de notre premiet _vhost_, par exemple le _vhost_ [simplonsandbox1.local](http://simplonsandbox1.local) créé dans le [[How To dédié|HowTo VHosts]]    
+
+Le _DocumentRoot_ étant positionné sur _/var/www/simplon1_ , on édite le fichier _/var/www/simplon1/.htaccess_ : 
+```bash
+sudo pico /var/www/simplon1/.htaccess
+```
+Et on y met : 
+```htaccess
+RewriteEngine On
+RewriteRule ^display-http-headers$ displayheaders.php [NC,L]
+```
+On pointe le navigateur **du système hôte** vers l'URL [http://simplonsandbox1.local/display-http-headers](http://simplonsandbox1.local/display-http-headers) pour vérifier qu'on accède au même contenu que via l'adresse du script directement.    
+
 ## Utiliser les références arrière (back references)
