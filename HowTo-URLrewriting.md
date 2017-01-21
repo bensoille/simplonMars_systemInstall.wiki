@@ -110,4 +110,9 @@ Et modifions notre script PHP pour afficher les paramètres reçus en GET : `pic
 
 </body></html>
 ```
-NOTE : plus d'infos sur la variable _$\_GET_ ici : [PHP#les-variables-superglobales](PHP#les-variables-superglobales)
+NOTE : plus d'infos sur la variable _$\_GET_ ici : [Les variables superglobales](PHP#les-variables-superglobales)    
+
+On pointe le navigateur **du système hôte** vers les URLs suivantes pour afficher les valeurs des paramètres transmis au script en GET : 
+* [http://simplonsandbox1.local/article/12345/tablette-Samsung-S7-neuve/view.html](http://simplonsandbox1.local/article/12345/tablette-Samsung-S7-neuve/view.html)
+* [http://simplonsandbox1.local/article/chanel-4512-cf32-fr/sac-a-main-chanel-occasion-tres-bon-etat/view.html](http://simplonsandbox1.local/article/chanel-4512-cf32-fr/sac-a-main-chanel-occasion-tres-bon-etat/view.html)
+* ...
