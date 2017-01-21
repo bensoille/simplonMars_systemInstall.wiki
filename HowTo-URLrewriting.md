@@ -98,16 +98,16 @@ Et modifions notre script PHP pour afficher les paramètres reçus en GET : `pic
 <html><body>
 
 <?php
-  $collector = ‘’ ;
+  $collector = '' ;
   foreach($_SERVER as $key => $value) {
-    $collector .= ‘<tr><td>’ . $key . ‘</td><td>’ . $value . ‘</td></tr>’ . « \n »;
+    $collector .= '<tr><td>' . $key . '</td><td>' . $value . '</td></tr>' . "\n" ;
   }
 ?>
 
-<pre><?php print_r($_GET) ;?></pre>
+<pre><?php print_r($_GET) ; ?></pre>
 
 <table>
-  <?php echo $collector ;?>
+  <?php echo $collector ; ?>
 </table>
 
 </body></html>
