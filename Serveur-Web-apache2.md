@@ -46,5 +46,14 @@ Ci-dessous la capture d'écran du _developer tools_ de chrome, qui affiche le d�
 
 Le hader utile ici est le header **Host** . Cette valeur est examinée par apache avant toute chose, et : 
 * si le domaine fait partie des `ServerName` configurés dans les _virtual hosts_, la requête est routée vers ce _virtual host_
-* sinon, c'est le site _default_ qui joue éventuellement le rôle de _catchall_ (si ce _vhost default_ est activé)
+* sinon, c'est le site _default_ qui joue éventuellement le rôle de _catchall_ (si ce _vhost default_ est activé)    
+
+## La réécriture d'URL
+Apache fournit un module (pas forcément chargé par défaut) qui permet d' "inventer" des jolies URLs virtuelles.    
+
+**Ce modue _rewrite_ doit être activé avant toute chose**, et apache doit être configuré pour autoriser les opérations de réécriture. Voir le HowTo dédié.    
+
+### Le fichier _.htaccess_
+La documentation est abondante sur le sujet, notamment sur le site web de _apache httpd_ : [http://httpd.apache.org/docs/current/howto/htaccess.html](http://httpd.apache.org/docs/current/howto/htaccess.html)
+    
 
