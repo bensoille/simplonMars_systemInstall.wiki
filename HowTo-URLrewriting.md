@@ -63,6 +63,8 @@ qui contiendra :
   </pre>
 </body></html>
 ```
+NOTE : plus d'infos sur les variables _$\_SERVER_ et _$\_GET_ ici : [Les variables superglobales](PHP#les-variables-superglobales)    
+
 Et on vérifie que les valeurs de la variable PHP _$\_SERVER_ s'affichent sur la page en pointant le navigateur **du système hôte** vers l'URL [http://simplonsandbox1.local/displayheaders.php](http://simplonsandbox1.local/displayheaders.php)
 
 ## Ecrire un fichier .htaccess
