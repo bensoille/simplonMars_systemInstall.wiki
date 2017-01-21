@@ -4,7 +4,7 @@ Il serait trop long d'expliquer le principe ici, je donne quelques liens dans le
 C'est cette technique qui va être utilisée pour configurer nos jolies urls, il est nécessaire d'avoir un peu de connaissance sur le sujet pour poursuivre ce How To    
 
 ## Activer le module apache mod_rewrite
-Ce module est installé automatiquement lors de l'installation via _apt_, mais il n'est pas forcément activvé par défaut dans toutes les distributions. Pour en être sûr, on l'active : 
+Ce module est installé automatiquement lors de l'installation via _apt_, mais il n'est pas forcément activé par défaut dans toutes les distributions. Pour en être sûr, on l'active : 
 ```bash
 sudo a2enmod rewrite
 ```
@@ -51,9 +51,9 @@ On place un script PHP _displayheaders.php_ sur le root de notre premiet _vhost_
 
 Le _DocumentRoot_ étant positionné sur _/var/www/simplon1_ , on édite le fichier _/var/www/simplon1/displayheaders.php_ : 
 ```bash
-sudo pico /var/www/simplon1/displayheaders.php
+pico /var/www/simplon1/displayheaders.php
 ```
-qui contient : 
+qui contiendra : 
 ```php
 <html><body>
   <pre>
@@ -70,13 +70,43 @@ On va placer un fichier _.htaccess_ sur le root de notre premiet _vhost_, par ex
 
 Le _DocumentRoot_ étant positionné sur _/var/www/simplon1_ , on édite le fichier _/var/www/simplon1/.htaccess_ : 
 ```bash
-sudo pico /var/www/simplon1/.htaccess
+pico /var/www/simplon1/.htaccess
 ```
 Et on y met : 
-```htaccess
+```apache
 RewriteEngine On
 RewriteRule ^display-http-headers$ displayheaders.php [NC,L]
 ```
 On pointe le navigateur **du système hôte** vers l'URL [http://simplonsandbox1.local/display-http-headers](http://simplonsandbox1.local/display-http-headers) pour vérifier qu'on accède au même contenu que via l'adresse du script directement.    
 
 ## Utiliser les références arrière (back references)
+On va démontrer qu'**on peut construire de jolies URLs et récupérer d'éventuelles informations contenues dans cette URL**, comme notamment un id d'article dans une boutique en ligne.    
+
+Admettons donc qu'on aie une boutique en ligne ;    
+On décide que les articles de notre boutique seront accédés à des urls de la forme : `http://nomdedomaine.com/article/<id_de_l_article>/<description_de_l_article>/view.html` , pour booster notre référencement naturel et rassurer l'utilisateur avec une adresse concise et facile à comprendre.    
+
+Modifions notre _.htaccess_ pour passer les paramètres utiles à notre script PHP : `pico /var/www/simplon1/.htaccess` pour le transformer en : 
+```apache
+RewriteEngine On
+RewriteRule ^article/(.*)/(.*)/view.html$ displayheaders.php?articleid=$1&articledesc=$2 [NC,L]
+```
+
+Et modifions notre script PHP pour afficher les paramètres reçus en GET : `pico /var/www/simplon1/displayheaders.php` , et le transformer en : 
+```php
+<html><body>
+
+<?php
+  $collector = ‘’ ;
+  foreach($_SERVER as $key => $value) {
+    $collector .= ‘<tr><td>’ . $key . ‘</td><td>’ . $value . ‘</td></tr>’ . « \n »;
+  }
+?>
+
+<pre><?php print_r($_GET) ;?></pre>
+
+<table>
+  <?php echo $collector ;?>
+</table>
+
+</body></html>
+```
