@@ -115,4 +115,6 @@ NOTE : plus d'infos sur la variable _$\_GET_ ici : [Les variables superglobales]
 On pointe le navigateur **du système hôte** vers les URLs suivantes pour afficher les valeurs des paramètres transmis au script en GET : 
 * [http://simplonsandbox1.local/article/12345/tablette-Samsung-S7-neuve/view.html](http://simplonsandbox1.local/article/12345/tablette-Samsung-S7-neuve/view.html)
 * [http://simplonsandbox1.local/article/chanel-4512-cf32-fr/sac-a-main-chanel-occasion-tres-bon-etat/view.html](http://simplonsandbox1.local/article/chanel-4512-cf32-fr/sac-a-main-chanel-occasion-tres-bon-etat/view.html)
-* ...
+* ...    
+
+On note qu'ici, **la description qui figure dans l'URL ne sert QUE pour les moteurs de recherche**. Seul l'id de l'article sera vraisemblablement utilisé dans le script PHP.
