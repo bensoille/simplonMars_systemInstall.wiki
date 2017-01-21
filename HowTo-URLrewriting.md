@@ -55,7 +55,7 @@ Le _DocumentRoot_ étant positionné sur _/var/www/simplon1_ , on édite le fich
 pico /var/www/simplon1/displayheaders.php
 ```
 qui contiendra : 
-```php
+```html+php
 <html><body>
   <pre>
     <?php
@@ -95,7 +95,7 @@ RewriteRule ^article/(.*)/(.*)/view.html$ displayheaders.php?articleid=$1&articl
 ```
 
 Et modifions notre script PHP pour afficher les paramètres reçus en GET : `pico /var/www/simplon1/displayheaders.php` , et le transformer en : 
-```php
+```html+php
 <html><body>
 
 <?php
