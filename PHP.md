@@ -8,3 +8,7 @@ Nous allons utiliser _PHP_ via le module _apache_ idoine (si, si, idoine), et pr
 
 ## La lib phpmysql
 On utilise aussi un _binding_ php <-> mysql , la documentation en ligne est abondante, notamment ici : [http://php.net/manual/en/mysqlinfo.library.choosing.php](http://php.net/manual/en/mysqlinfo.library.choosing.php) ou là : [https://dev.mysql.com/doc/apis-php/en/](https://dev.mysql.com/doc/apis-php/en/)    
+
+## Les variables superglobales
+Certaines informations d'environnement sont accessibles facilement via des variables superglobales dans PHP. La documentation est abondante, notamment [http://www.w3schools.com/php/php_superglobals.asp](http://www.w3schools.com/php/php_superglobals.asp)    
+On utilise très courrament les superglobales **$_SERVER** , **$_POST** , **$_GET**    
