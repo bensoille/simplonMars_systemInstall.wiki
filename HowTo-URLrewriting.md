@@ -110,3 +110,4 @@ Et modifions notre script PHP pour afficher les paramètres reçus en GET : `pic
 
 </body></html>
 ```
+NOTE : plus d'infos sur la variable _$\_GET_ ici : [PHP#les-variables-superglobales](PHP#les-variables-superglobales)
