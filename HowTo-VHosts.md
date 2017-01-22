@@ -3,7 +3,9 @@ Le principe général des _virtual hosts_ dans apache est expliqué [dans ce par
 
 On va s'attacher dans ce HowTo à créer 2 nouveaux virtual hosts dans apache, accessibles aux URLs : 
 * [http://simplonsandbox1.local](http://simplonsandbox1.local)
-* [http://simplonsandbox2.local](http://simplonsandbox2.local)
+* [http://simplonsandbox2.local](http://simplonsandbox2.local)    
+   
+**Toutes les commandes ci-dessous sont à éxécuter dans la VM, connecté via ssh** , sauf avis contraire.    
 
 ## La résolution de nom : le _DNS_, le fichier `/etc/hosts`
 On va déclarer **localement** les noms de domaine dont on a besoin. En effet, la résolution de nom de domaine se fait en plusieurs étapes, lorsque vous demandez _google.com_, par exemple.    
