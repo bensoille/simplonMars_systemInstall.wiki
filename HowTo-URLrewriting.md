@@ -3,6 +3,8 @@
 Il serait trop long d'expliquer le principe ici, je donne quelques liens dans le [[paragraphe dédié|Serveur-Web-apache2#la-réécriture-durl]].    
 De plus, je vous invite à vous documenter sur les expressions régulières, brièvement présentées dans le [[paragraphe dédié|Serveur-Web-apache2#les-expressions-régulières]].     
 C'est cette technique d'expressions régulières qui va être utilisée pour configurer nos jolies urls, il est nécessaire d'avoir un peu de connaissance sur le sujet pour poursuivre ce How To    
+   
+**Toutes les commandes ci-dessous sont à éxécuter dans la VM, connecté via ssh** , sauf avis contraire.    
 
 ## Activer le module apache mod_rewrite
 Ce module est installé automatiquement lors de l'installation via _apt_, mais il n'est pas forcément activé par défaut dans toutes les distributions. Pour en être sûr, on l'active : 
