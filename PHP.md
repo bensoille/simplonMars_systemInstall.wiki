@@ -12,3 +12,7 @@ On utilise aussi un _binding_ php <-> mysql , la documentation en ligne est abon
 ## Les variables superglobales
 Certaines informations d'environnement sont accessibles facilement via des variables superglobales dans PHP. La documentation est abondante, notamment [http://www.w3schools.com/php/php_superglobals.asp](http://www.w3schools.com/php/php_superglobals.asp)    
 On utilise très courrament les superglobales **$_SERVER** , **$_POST** , **$_GET**    
+
+## Le debugger _xdebug_
+On doit pouvoir éxécuter les scripts _php_ en pas à pas, et ainsi pouvoir inspecter l'état de la mémoire, le stack, placer des breakpoints, ... Cette technique permet de produire un code d'une grande qualité.    
+La documentation est abondante en ligne, à commencer par [le site de l'éditeur du paquet](https://xdebug.org/docs/remote).    
