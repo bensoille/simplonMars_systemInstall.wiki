@@ -49,13 +49,20 @@ De fait on a besoin de quelques outils supplémentaires, pour installer l'enviro
 Les fichiers _php_ qu'on va éditer pour développer le projet se trouvent physiquement sur la machine locale.    
 A contrario, les fichiers _php_ qui seront exécutés pour tester le code en cours de développement seront dans une machine virtuelle, qui dispose de ses propres services web et de bases de données.   
 
-**On écrit sur la machine locale, on teste dans la VM**    
-Ces fichiers doivent **être strictement identiques** de part et d'autre, sous peine d'aboutir à des incompréhensions... (Mais où est passée ma modife ??)   
+**On écrit sur la machine locale, on teste dans la VM**. Ces fichiers doivent **être strictement identiques** de part et d'autre, sous peine d'aboutir à des incompréhensions... (Mais où est passée ma modife ??)   
+
 On pourrait assurer la synchronisation de ces fichiers _à la main_ ; en envoyant le fichier modifié, à chaque écriture, via scp. Possible, mais de toute évidence source d'erreurs et d'oublis.    
-
-
+Il existe heureusement une foule de _plugins_ qui vont assurer cette synchro. En effet cette technique est extrêmement répandue, en raison des nombreux avantages qu'elle présente.
 
 ## Ajout d'un debugger PHP    
+Ecrire du code _php_ sans _debugger_ revient à naviguer en mer, de nuit et dans le brouillard : on suppose qu'on connait l'environnement parce qu'on a des cartes marines, mais on n'a aucune idée d'éventuels obstacles flottants ou d'autres navires qui feraient route collision.    
+
+On a besoin d'éxécuter nos productions en pas à pas, et ainsi inspecter l'état des variables, du stack, etc... **en cours d'éxécution**. Cette technique permet de produire au plus vite, un code cohérent et assez optimal.    
+
+Pour le langage _php_, au sein d'_apache_, la fonctionnalité de debugger est fournie sous forme d'une architecture client/serveur :    
+* on ajoute à _php_ / _apache_ dans la VM un paquet qui tiendra lieu de client    
+* on ajoute à notre éditeur de texte un plugin qui tiendra lieu de serveur de debug    
+
 
 ## L'architecture cible    
 
