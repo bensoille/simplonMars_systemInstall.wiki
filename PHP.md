@@ -15,4 +15,4 @@ On utilise très courrament les superglobales **$_SERVER** , **$_POST** , **$_GE
 
 ## Le debugger _xdebug_
 On doit pouvoir éxécuter les scripts _php_ en pas à pas, et ainsi pouvoir inspecter l'état de la mémoire, le stack, placer des breakpoints, ... Cette technique permet de produire un code d'une grande qualité.    
-La documentation est abondante en ligne, à commencer par [le site de l'éditeur du paquet](https://xdebug.org/docs/remote).    
+La documentation est abondante en ligne, à commencer par [le site de l'éditeur du paquet](https://xdebug.org/docs/remote), ou bien [une version plus digeste sur openclassrooms](https://openclassrooms.com/courses/php-utiliser-un-debogueur-pour-php-xdebug).    
