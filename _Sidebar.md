@@ -8,6 +8,7 @@
 * [[Le langage côté serveur PHP|PHP]]
     * [[Les variables superglobales|PHP#les-variables-superglobales]]
 * [[L'interface de gestion MySQL PhpMyAdmin|PhpMyAdmin]]
+* [[L'environnement de développement|wiki#lenvironnement-de-d%C3%A9veloppement]]
 * **How To**
     * [[Installer virtualbox|HowTo VirtualBox]]
     * [[Installer le stack LAMP|HowTo LAMP]]
