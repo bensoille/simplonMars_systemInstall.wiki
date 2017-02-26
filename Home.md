@@ -80,4 +80,4 @@ La VM représentée ci-dessus constitue le _service_ final, tel qu'il sera dépl
 * [[Une procédure détaillée de l'installation de VirtualBox sur le système hôte|HowTo VirtualBox]]    
 * [[Une procédure détaillée de l'installation du stack LAMP|HowTo LAMP]]    
 * [[Une procédure détaillée pour la création de virtual hosts dans apache|HowTo VHosts]]
-* [[Une procédure détaillée pour la réécriture d'URL dans apache|HowTo-URLrewriting]]
+* [[Une procédure détaillée de l'installation d'un environnement de développement avec **xdebug**|HowTo xdebug]]
