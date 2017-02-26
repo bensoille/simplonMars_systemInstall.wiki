@@ -41,7 +41,8 @@ De plus, **on a besoin** d'outils qui nous permettront de :
 
 De fait on a besoin de quelques outils supplémentaires, pour installer l'environnement complet qui permettra de travailler au mieux.
 
-Les **deux fonctionnalités principales** dont on a besoin sont : 
+Les **deux fonctionnalités principales** dont on a besoin sont :    
+
 1. un plugin pour dupliquer les sources _php_ locales vers notre VM qui servira les scripts avec son _apache_    
 1. un _debugger php_ pour faire du pas à pas dans nos scripts _php_    
 
