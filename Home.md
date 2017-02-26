@@ -69,6 +69,12 @@ Pour le langage _php_, au sein d'_apache_, la fonctionnalité de debugger est fo
 On vise, au sein de la VM, l'architecture suivante :    
 ![Archi cible dans la VM](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackLAMPxdebug.jpg)
 
+Cette VM expose les fonctionnalités utiles à l'éxécution des scripts _php_, et permet éventuellement de faire du pas à pas, si du côté du client web on a installé les fonctionnalités idoines.    
+
+La VM représentée ci-dessus constitue le _service_ final, tel qu'il sera déployé au moment voulu. Cette VM fait partie du schéma d'archi suivant, du point de vue de la machine hôte :    
+
+![Schéma archi IDE xdebug en VM total](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackXDebug.jpg)
+
 
 ## How To
 * [[Une procédure détaillée de l'installation de VirtualBox sur le système hôte|HowTo VirtualBox]]    
