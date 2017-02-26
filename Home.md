@@ -38,15 +38,21 @@ De plus, **on a besoin** d'outils qui nous permettront de :
 * comprendre très précisément les contextes d'éxécution de nos scripts _php_
 * produire du code _cohérent_
 * versionner notre travail, comme d'habitude avec _git_
+* travailler dans un environnement au plus proche de celui disponible sur le serveur où on va déployer notre site ; éventuellement même en utilisant le même nom de domaine final
 
-De fait on a besoin de quelques outils supplémentaires, pour installer l'environnement complet qui permettra de travailler au mieux.
-
-Les **deux fonctionnalités principales** dont on a besoin sont :    
+De fait on a besoin de quelques outils supplémentaires, pour installer l'environnement complet qui permettra de travailler au mieux. Les **deux fonctionnalités principales** dont on a besoin sont :    
 
 1. un plugin pour dupliquer les sources _php_ locales vers notre VM qui servira les scripts avec son _apache_    
 1. un _debugger php_ pour faire du pas à pas dans nos scripts _php_    
 
 ## Ajout d'un procédé de duplication des sources    
+Les fichiers _php_ qu'on va éditer pour développer le projet se trouvent physiquement sur la machine locale.    
+A contrario, les fichiers _php_ qui seront exécutés pour tester le code en cours de développement seront dans une machine virtuelle, qui dispose de ses propres services web et de bases de données.   
+
+**On écrit sur la machine locale, on teste dans la VM**    
+Ces fichiers doivent **être strictement identiques** de part et d'autre, sous peine d'aboutir à des incompréhensions... (Mais où est passée ma modife ??)   
+On pourrait assurer la synchronisation de ces fichiers _à la main_ ; en envoyant le fichier modifié, à chaque écriture, via scp. Possible, mais de toute évidence source d'erreurs et d'oublis.    
+
 
 
 ## Ajout d'un debugger PHP    
