@@ -29,17 +29,28 @@ Dans la terminologie, on distingue :
 # L'environnement de développement
 
 ## Les fonctionnalités du développeur en herbe    
-Dans un environnement professionnel, on doit pouvoir modifier et éxécuter des fichiers _php_ en permanence, et surtout en évitant de :    
+Dans un environnement professionnel, on doit pouvoir modifier et éxécuter des fichiers _php_ en permanence, et surtout **en évitant** de :    
 * écraser le travail des autres collaborateurs
 * introduire des bugs dans l'éventuel site en production
-* exposer sur internet les nouvelles fonctionnalités en cours de développement
+* exposer sur internet les nouvelles fonctionnalités en cours de développement    
 
-## L'architecture cible    
+De plus, **on a besoin** d'outils qui nous permettront de : 
+* comprendre très précisément les contextes d'éxécution de nos scripts _php_
+* produire du code _cohérent_
+* versionner notre travail, comme d'habitude avec _git_
+
+De fait on a besoin de quelques outils supplémentaires, pour installer l'environnement complet qui permettra de travailler au mieux.
+
+Les **deux fonctionnalités principales** dont on a besoin sont : 
+1. un plugin pour dupliquer les sources _php_ locales vers notre VM qui servira les scripts avec son _apache_
+2. un _debugger php_ pour faire du pas à pas dans nos scripts _php_
 
 ## Ajout d'un procédé de duplication des sources    
 
+
 ## Ajout d'un debugger PHP    
 
+## L'architecture cible    
 
 
 ## How To
