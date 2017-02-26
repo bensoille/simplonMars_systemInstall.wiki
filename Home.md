@@ -26,10 +26,21 @@ Dans la terminologie, on distingue :
 
 ![Virtualbox Stack schema](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackVBox.jpg)    
 
-# Ajout d'un debugger PHP
+# L'environnement de développement
 
-## Le paquet _php5-xdebug_ : le client de debug    
-## Le plugin Atom _php-debug_ : le serveur de debug
+## Les fonctionnalités du développeur en herbe    
+Dans un environnement professionnel, on doit pouvoir modifier et éxécuter des fichiers _php_ en permanence, et surtout en évitant de :    
+* écraser le travail des autres collaborateurs
+* introduire des bugs dans l'éventuel site en production
+* exposer sur internet les nouvelles fonctionnalités en cours de développement
+
+## L'architecture cible    
+
+## Ajout d'un procédé de duplication des sources    
+
+## Ajout d'un debugger PHP    
+
+
 
 ## How To
 * [[Une procédure détaillée de l'installation de VirtualBox sur le système hôte|HowTo VirtualBox]]    
