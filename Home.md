@@ -26,6 +26,11 @@ Dans la terminologie, on distingue :
 
 ![Virtualbox Stack schema](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackVBox.jpg)    
 
+# Ajout d'un debugger PHP
+
+## Le paquet _php5-xdebug_ : le client de debug    
+## Le plugin Atom _php-debug_ : le serveur de debug
+
 ## How To
 * [[Une procédure détaillée de l'installation de VirtualBox sur le système hôte|HowTo VirtualBox]]    
 * [[Une procédure détaillée de l'installation du stack LAMP|HowTo LAMP]]    
