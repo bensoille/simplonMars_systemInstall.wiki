@@ -14,4 +14,4 @@
     * [[Installer le stack LAMP|HowTo LAMP]]
     * [[Configurer des vhosts apache|HowTo VHosts]]
     * [[La réécriture d'URL|HowTo URLrewriting]]
-    * [[Environnement de développement avec **xdebug** |HowTo xdebug]]
+    * [[Environnement de développement avec xdebug|HowTo xdebug]]
