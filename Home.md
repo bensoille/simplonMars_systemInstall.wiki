@@ -35,6 +35,7 @@ Dans un environnement professionnel, on doit pouvoir modifier et éxécuter des 
 * exposer sur internet les nouvelles fonctionnalités en cours de développement    
 
 De plus, **on a besoin** d'outils qui nous permettront de : 
+* créer des dossiers de _projets_, qui permettront de configurer les dossiers séparément, et surtout une seule fois
 * comprendre très précisément les contextes d'éxécution de nos scripts _php_
 * produire du code _cohérent_
 * versionner notre travail, comme d'habitude avec _git_
@@ -44,6 +45,10 @@ De fait on a besoin de quelques outils supplémentaires, pour installer l'enviro
 
 1. un plugin pour dupliquer les sources _php_ locales vers notre VM qui servira les scripts avec son _apache_    
 1. un _debugger php_ pour faire du pas à pas dans nos scripts _php_    
+
+## Les dossiers de _projet_
+Dans l'éditeur de texte, on a besoin de définir des _dossiers de projets_, pour isoler chaque appli ou site web sur lesquels on est amené à travailler. Chacun de ces projets aura des informations de configuration qui lui sont propres, comme l'adresse des sources distantes, les credentials pour s'y connecter, etc...    
+Vous aurez ainsi de multiples projets configurés dans votre _IDE_, qui seront autant de sites ou applis sur lesquels vous aurez agi.
 
 ## Ajout d'un procédé de duplication des sources    
 Les fichiers _php_ qu'on va éditer pour développer le projet se trouvent physiquement sur la machine locale.    
