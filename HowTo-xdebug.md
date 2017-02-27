@@ -48,6 +48,8 @@ On pourrait examiner un `phpinfo()` pour retrouver les détails de la configurat
 A ce stade on aboutit au stack logiciel suivant **dans la VM** : 
 ![Stack logiciel LAMP xdebug](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackLAMP-apachephpmysqlxdebug.jpg)
 
+Le module _xdebug_ envoie ses messages durant l'éxécution des scripts _php_, mais aucun service n'écoute à l'adresse définie. Le service sera "branché" dans le paragraphe "[[tout brancher ensemble|HowTo-xdebug#tout-brancher-ensemble]], plus bas
+
 ## Installation des outils locaux
 On a choisi l'éditeur de texte _Atom_, qui est configurable et open source. Il n'est pas disponible dans les dépôts d'ubuntu, il faut le charger depuis le site de l'éditeur : [https://atom.io/](https://atom.io/)    
 
