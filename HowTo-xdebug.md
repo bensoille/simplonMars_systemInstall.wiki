@@ -109,7 +109,11 @@ On aboutit au fichier **`/etc/apache2/sites-available/example.com.conf`** suivan
         CustomLog ${APACHE_LOG_DIR}/example.com.access.log combined
 </VirtualHost>
 ```
-Ce fichier étant fourni, **procédez à toutes les étapes décrites dans le [[HowTo dédié|HowTo-VHosts]]**
+Ce fichier étant fourni, **procédez à toutes les étapes décrites dans le [[HowTo dédié|HowTo-VHosts]]**    
+
+A ce stade, on aboutit au stack suivant, **dans la VM** : 
+![Définition vhosts avec xdebug](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackXDebugVhosts.jpg)
+
 
 ## Tout brancher ensemble
 
