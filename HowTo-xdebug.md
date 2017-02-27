@@ -98,7 +98,7 @@ On aboutit au fichier **`/etc/apache2/sites-available/example.com.conf`** suivan
         CustomLog ${APACHE_LOG_DIR}/example.com.access.log combined
 </VirtualHost>
 ```
-
+Ce fichier étant fourni, **procédez à toutes les étapes décrites dans le [[HowTo dédié|HowTo-VHosts]]**
 
 ## Tout brancher ensemble
 
