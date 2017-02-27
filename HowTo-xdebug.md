@@ -49,7 +49,7 @@ On a choisi l'éditeur de texte _Atom_, qui est configurable et open source. Il 
 **Sur la machine locale**, on va augmenter l'éditeur de texte, pour qu'il fournisse les fonctionnalités de base d'un IDE. Voir [la définition d'un IDE sur wikipedia](https://fr.wikipedia.org/wiki/Environnement_de_développement)    
 
 ### Plugin atom _remote-sync_
-Ce plugin va se charger de la synchronisation des sources _php_ entre notre copie locale (versionnée par _git_), et la copie "testée" qui est servie par le _apache_ de la VM. Le principe est brièvement expliqué [[dans ce paragraphe|Home#les-fonctionnalités-du-développeur-en-herbe]]
+Ce plugin va se charger de la synchronisation des sources _php_ entre notre copie locale (versionnée par _git_), et la copie "testée" qui est servie par le _apache_ de la VM. Le principe est brièvement expliqué [[dans ce paragraphe|Home#ajout-dun-procédé-de-duplication-des-sources]]
 
 #### Configuration
 
