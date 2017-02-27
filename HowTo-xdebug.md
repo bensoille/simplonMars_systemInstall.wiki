@@ -26,7 +26,8 @@ Puis on redémarre _apache_ pour qu'il charge php avec notre module _xdebug_ con
 ```bash
 sudo service apache2 restart
 ```
-On pourrait examiner un `phpinfo()` pour voir les détails de la configuration de notre module _xdebug_
+On pourrait examiner un `phpinfo()` pour retrouver les détails de la configuration de notre module _xdebug_
+![Capture phpinfo avec xdebug](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/phpinfo-xdebug.png)
 
 ## Installation des outils locaux
 
