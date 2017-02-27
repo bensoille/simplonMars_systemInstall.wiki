@@ -47,9 +47,12 @@ On pourrait examiner un `phpinfo()` pour retrouver les détails de la configurat
 On a choisi l'éditeur de texte _Atom_, qui est configurable et open source. Il n'est pas disponible dans les dépôts d'ubuntu, il faut le charger depuis le site de l'éditeur : [https://atom.io/](https://atom.io/)    
 
 **Sur la machine locale**, on va augmenter l'éditeur de texte, pour qu'il fournisse les fonctionnalités de base d'un IDE. Voir [la définition d'un IDE sur wikipedia](https://fr.wikipedia.org/wiki/Environnement_de_développement)    
+Pour l'installation des plugins _Atom_, on va utiliser l'outil disponible dans _Atom_ lui-même, accessible via le menu 'Edit' -> 'Préférences' , puis l'onglet 'Install' à gauche de la fenêtre 'Settings' qui s'est ouverte. 
 
 ### Plugin atom _remote-sync_
-Ce plugin va se charger de la synchronisation des sources _php_ entre notre copie locale (versionnée par _git_), et la copie "testée" qui est servie par le _apache_ de la VM. Le principe est brièvement expliqué [[dans ce paragraphe|Home#ajout-dun-procédé-de-duplication-des-sources]]
+Ce plugin va se charger de la synchronisation des sources _php_ entre notre copie locale (versionnée par _git_), et la copie "testée" qui est servie par le _apache_ de la VM. Le principe est brièvement expliqué [[dans ce paragraphe|Home#ajout-dun-procédé-de-duplication-des-sources]]    
+On l'installe via l'outil interne d'_Atom_, comme dans la capture ci-dessous : 
+![Installation plugin remote-sync dans Atom](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/installPluginAtomRemoteSync.png)
 
 #### Configuration
 
