@@ -8,7 +8,9 @@ On va installer tout le nécessaire pour créer un projet PHP qui sera hébergé
 * ce nom de domaine pointe vers un hébergement réel quelque part dans le monde
 * lorsque les crawlers visiteront ce howto, ils ne tomberont pas sur un domaine qui appartient à quelqu'un au hasard ; on ne participera pas au pagerank d'inconnus...    
 
-Sur notre machine locale, on va simuler le contrôle du domaine example.com , qui du point de vue de notre machine locale pointera vers notre VM. Pour tous les autres gens sur la planète, le domaine example.com pointera toujours vers l'hébergement réel du domaine.
+Sur notre machine locale, on va simuler le contrôle du domaine example.com , qui du point de vue de notre machine locale pointera vers notre VM. Pour tous les autres gens sur la planète, le domaine example.com pointera toujours vers l'hébergement réel du domaine.    
+
+Il est évident qu'il faut avoir suivi les _HowTos_ dédiés pour construire la VM sur laquelle on va travailler : [[HowTo VirtualBox|HowTo-VirtualBox]] et [[HowTo LAMP|HowTo-LAMP]].    
 
 ## Installation du paquet _php5-xdebug_ dans la VM
 Note : Les manipulations suivantes doivent être faites **dans la VM**
