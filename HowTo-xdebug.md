@@ -1,5 +1,7 @@
 # L'installation de l'environnement de développement complet
 
+**Disclaimer** : Cette configuration **ne doit pas** être exposée sur internet ; elle pose des problèmes de sécurité évidents. On installe ici cette architecture **dans une VM qui n'est accessible QUE depuis le système hôte** 
+
 ## Installation du paquet _php5-xdebug_ dans la VM
 Note : Les manipulations suivantes doivent être faites **dans la VM**
 On installe simplement le module _xdebug_ avec _apt_ : 
