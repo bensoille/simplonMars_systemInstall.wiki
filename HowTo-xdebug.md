@@ -58,6 +58,7 @@ Et on va "donner" ce dossier à _Atom_, en tant que _dossier de projet_ ; dans _
 
 ### Plugin atom _remote-sync_
 Ce plugin va se charger de la synchronisation des sources _php_ entre notre copie locale (versionnée par _git_), et la copie "testée" qui est servie par le _apache_ de la VM. Le principe est brièvement expliqué [[dans ce paragraphe|Home#ajout-dun-procédé-de-duplication-des-sources]]    
+
 On l'installe via l'outil interne d'_Atom_, comme dans la capture ci-dessous : 
 ![Installation plugin remote-sync dans Atom](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/installPluginAtomRemoteSync.png)
 
@@ -65,6 +66,12 @@ On l'installe via l'outil interne d'_Atom_, comme dans la capture ci-dessous :
 La configuration du module se fait par projet, le détail sera donné dans le paragraphe "[[tout brancher ensemble|HowTo-xdebug#tout-brancher-ensemble]]" plus bas.    
 
 ### Plugin atom _php-debug_
+Ce plugin fournit l'interface _serveur_ du procéde de _remote debug_.     
+
+
+On l'installe via l'outil interne d'_Atom_, comme dans la capture ci-dessous : 
+![Installation plugin php-debug dans Atom](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/installPluginAtomPhpDebug.png)
+
 #### Configuration
 
 ## Création du _VHOST_ dans le _apache_ de la VM
