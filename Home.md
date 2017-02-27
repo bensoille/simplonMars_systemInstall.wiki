@@ -41,7 +41,7 @@ De plus, **on a besoin** d'outils qui nous permettront de :
 * versionner notre travail, comme d'habitude avec _git_
 * travailler dans un environnement au plus proche de celui disponible sur le serveur où on va déployer notre site ; éventuellement même en utilisant le même nom de domaine final
 
-De fait on a besoin de quelques outils supplémentaires, pour installer l'environnement complet qui permettra de travailler au mieux. Les **deux fonctionnalités principales** dont on a besoin sont :    
+De fait **Sur la machine locale**, on va augmenter l'éditeur de texte, pour qu'il fournisse les fonctionnalités de base d'un IDE. Voir [la définition d'un IDE sur wikipedia](https://fr.wikipedia.org/wiki/Environnement_de_développement). Les **deux fonctionnalités principales** dont on a besoin sont :    
 
 1. un plugin pour dupliquer les sources _php_ locales vers notre VM qui servira les scripts avec son _apache_    
 1. un _debugger php_ pour faire du pas à pas dans nos scripts _php_    
