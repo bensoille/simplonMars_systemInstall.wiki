@@ -77,7 +77,10 @@ On configure ce plugin globalement, principalement en lui donnant :
 * le **_path map_** : on renseigne le plugin des chemins des sources php de part et d'autre. Autrement dit, on définit la correspondance entre : 
   * le chemin des sources php sur la machine locale ; la copie des sources qui sera éditée dans _Atom_ et qui sera versionnée avec _git_
   * le chemin des mêmes sources dans la VM ; la copie des sources qui sera éxécutée dans l'_apache_ de la VM
-* le port et éventuellement l'adresse du _serveur de debug_ ; le port 9000 est le port par défaut, on laisse comme ça. L'adresse est 127.0.0.1 (_localhost_) par défaut.
+* **le port** et éventuellement l'adresse **du _serveur de debug_** ; le port 9000 est le port par défaut, on laisse comme ça. L'adresse est 127.0.0.1 (_localhost_) par défaut.    
+
+Un exemple de configuration est représenté par la capture ci-dessous : 
+![Réglage plugin atom php-debug](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/settingPluginAtomPhpDebug.png)
 
 ## Création du _VHOST_ dans le _apache_ de la VM
 
