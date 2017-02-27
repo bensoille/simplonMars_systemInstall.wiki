@@ -89,7 +89,8 @@ On configure ce plugin globalement, principalement en lui donnant :
 Un exemple de configuration est représenté par la capture ci-dessous : 
 ![Réglage plugin atom php-debug](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/settingPluginAtomPhpDebug.png)    
 
-On aboutit à ce stade à larchitecture logicielle suivante **du point de vue du système hôte** : 
+
+On aboutit à ce stade à l'architecture logicielle suivante **du point de vue du système hôte** : 
 ![Archi soft système hôte step 1](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackXDebug-step1.jpg)
 
 ## Création du _VHOST_ dans le _apache_ de la VM
