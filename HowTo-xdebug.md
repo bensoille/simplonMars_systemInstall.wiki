@@ -1,7 +1,12 @@
 # L'installation de l'environnement de développement complet
 
 > **Disclaimer** : :exclamation: Cette configuration **ne doit pas** être exposée sur internet :exclamation:    
-> Elle pose des problèmes de sécurité évidents. On installe ici cette architecture **dans une VM qui n'est accessible QUE depuis le système hôte** 
+> Elle pose des problèmes de sécurité évidents. On installe ici cette architecture **dans une VM qui n'est accessible QUE depuis le système hôte**    
+
+On va installer tout le nécessaire pour créer un projet PHP qui sera hébergé plus tard sur le nom de domaine [http://www.example.com](http://www.example.com). Prenons ce nom de domaine "éducatif" pour illustrer notre HowTo : 
+* c'est un domaine réservé à des démonstrations, qui ne peut pas être acheté
+* ce nom de domaine pointe vers un hébergement réel quelque part dans le monde
+* lorsque les crawlers visiteront ce howto, ils ne tomberont pas sur un domaine qui appartient à quelqu'un au hasard ; on ne participera pas au pagerank d'inconnus...
 
 ## Installation du paquet _php5-xdebug_ dans la VM
 Note : Les manipulations suivantes doivent être faites **dans la VM**
