@@ -57,7 +57,9 @@ A contrario, les fichiers _php_ qui seront exécutés pour tester le code en cou
 **On écrit sur la machine locale, on teste dans la VM**. Ces fichiers doivent **être strictement identiques** de part et d'autre, sous peine d'aboutir à des incompréhensions... (Mais où est passée ma modife ??)   
 
 On pourrait assurer la synchronisation de ces fichiers _à la main_ ; en envoyant le fichier modifié, à chaque écriture, via scp. Possible, mais de toute évidence source d'erreurs et d'oublis.    
-Il existe heureusement une foule de _plugins_ qui vont assurer cette synchro. En effet cette technique est extrêmement répandue, en raison des nombreux avantages qu'elle présente.
+Il existe heureusement une foule de _plugins_ qui vont assurer cette synchro. En effet cette technique est extrêmement répandue, en raison des nombreux avantages qu'elle présente.    
+
+La synchronisation est configurée projet par projet dans l'_IDE_
 
 ## Ajout d'un debugger PHP    
 Ecrire du code _php_ sans _debugger_ revient à naviguer en mer, de nuit et dans le brouillard : on suppose qu'on connait l'environnement parce qu'on a des cartes marines, mais on n'a aucune idée d'éventuels obstacles flottants ou d'autres navires qui feraient route collision.    
@@ -68,7 +70,9 @@ Pour le langage _php_, au sein d'_apache_, la fonctionnalité de debugger est fo
 * on ajoute à _php_ / _apache_ dans la VM un paquet qui tiendra lieu de client    
 * on ajoute à notre éditeur de texte un plugin qui tiendra lieu de serveur de debug    
 
- Ici le **[[serveur de debug|PHP#le-debugger-xdebug]]** (le plugin installé dans notre éditeur de texte sur la machine locale) reçoit des _messages_ depuis le module _xdebug_ installé sur le _php_ de la VM.
+ Ici le **[[serveur de debug|PHP#le-debugger-xdebug]]** (le plugin installé dans notre éditeur de texte sur la machine locale) reçoit des _messages_ depuis le module _xdebug_ installé sur le _php_ de la VM.    
+
+Hélas, le serveur de debug est configuré globalement, ce qui oblige à une rigueur d'organisation des sources php de part et d'autre. Sinon, il faudra adapter le _path map_ à chaque switch d'un projet à l'autre.
 
 ## L'architecture cible    
 On vise, au sein de la VM, l'architecture suivante :    
