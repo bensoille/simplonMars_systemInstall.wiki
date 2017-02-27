@@ -16,6 +16,7 @@ Note : Les manipulations suivantes doivent être faites **dans la VM**
   ```
   sudo aptitude install php5-xdebug
   ```
+
 Quelques liens pour en savoir plus sur _xdebug_ sont donnés dans [[ce paragraphe|PHP#le-debugger-xdebug]].    
 
 On a besoin de configurer le module pour permettre du débug à distance ; en effet, les sources php **testées** se trouvent physiquement dans la VM. Le serveur web _apache_ de la VM va devoir communiquer avec notre éditeur de texte local pour permettre le pas à pas.
