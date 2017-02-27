@@ -12,28 +12,31 @@ Sur notre machine locale, on va simuler le contrôle du domaine example.com , qu
 
 ## Installation du paquet _php5-xdebug_ dans la VM
 Note : Les manipulations suivantes doivent être faites **dans la VM**
-On installe simplement le module _xdebug_ avec _apt_ : 
-```
-sudo aptitude install php5-xdebug
-```
+* On installe simplement le module _xdebug_ avec _apt_ : 
+  ```
+  sudo aptitude install php5-xdebug
+  ```
 Quelques liens pour en savoir plus sur _xdebug_ sont donnés dans [[ce paragraphe|PHP#le-debugger-xdebug]].    
+
 On a besoin de configurer le module pour permettre du débug à distance ; en effet, les sources php **testées** se trouvent physiquement dans la VM. Le serveur web _apache_ de la VM va devoir communiquer avec notre éditeur de texte local pour permettre le pas à pas.
-Il faut ajouter des lignes au fichier _/etc/php5/apache2/conf.d/20-xdebug.ini_ , pour qu'il ressemble à ça : 
-```ini
-zend_extension=xdebug.so
-xdebug.remote_enable=1
-xdebug.remote_host=127.0.0.1
-xdebug.remote_connect_back=1    # Not safe for production servers
-xdebug.remote_port=9000
-xdebug.remote_handler=dbgp
-xdebug.remote_mode=req
-xdebug.remote_autostart=true    # Not safe for production servers
-xdebug.idekey=xdebug.atom
-```
-Puis on redémarre _apache_ pour qu'il charge php avec notre module _xdebug_ configuré : 
-```bash
-sudo service apache2 restart
-```
+* Il faut ajouter des lignes au fichier _/etc/php5/apache2/conf.d/20-xdebug.ini_ , pour qu'il ressemble à ça : 
+  ```ini
+  zend_extension=xdebug.so
+  xdebug.remote_enable=1
+  xdebug.remote_host=127.0.0.1
+  xdebug.remote_connect_back=1    # Not safe for production servers
+  xdebug.remote_port=9000
+  xdebug.remote_handler=dbgp
+  xdebug.remote_mode=req
+  xdebug.remote_autostart=true    # Not safe for production servers
+  xdebug.idekey=xdebug.atom
+  ```
+
+* Puis on redémarre _apache_ pour qu'il charge php avec notre module _xdebug_ configuré : 
+  ```bash
+  sudo service apache2 restart
+  ```
+
 On pourrait examiner un `phpinfo()` pour retrouver les détails de la configuration de notre module _xdebug_
 ![Capture phpinfo avec xdebug](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/phpinfo-xdebug.png)
 
