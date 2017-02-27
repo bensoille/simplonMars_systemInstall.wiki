@@ -16,8 +16,12 @@ xdebug.remote_connect_back=1    # Not safe for production servers
 xdebug.remote_port=9000
 xdebug.remote_handler=dbgp
 xdebug.remote_mode=req
-xdebug.remote_autostart=true
+xdebug.remote_autostart=true    # Not safe for production servers
 xdebug.idekey=xdebug.atom
+```
+Puis on redémarre _apache_ pour qu'il charge php avec notre module _xdebug_ configuré : 
+```bash
+sudo service apache2 restart
 ```
 
 ## Installation des outils locaux
