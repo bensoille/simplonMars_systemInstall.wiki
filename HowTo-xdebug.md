@@ -16,7 +16,7 @@ On installe simplement le module _xdebug_ avec _apt_ :
 ```
 sudo aptitude install php5-xdebug
 ```
-
+Quelques liens pour en savoir plus sur _xdebug_ sont donnés dans [[ce paragraphe|PHP#le-debugger-xdebug]].    
 On a besoin de configurer le module pour permettre du débug à distance ; en effet, les sources php **testées** se trouvent physiquement dans la VM. Le serveur web _apache_ de la VM va devoir communiquer avec notre éditeur de texte local pour permettre le pas à pas.
 Il faut ajouter des lignes au fichier _/etc/php5/apache2/conf.d/20-xdebug.ini_ , pour qu'il ressemble à ça : 
 ```ini
