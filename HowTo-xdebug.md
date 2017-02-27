@@ -62,7 +62,7 @@ On l'installe via l'outil interne d'_Atom_, comme dans la capture ci-dessous :
 ![Installation plugin remote-sync dans Atom](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/installPluginAtomRemoteSync.png)
 
 #### Configuration
-La configuration du module se fait par projet, le détail sera donné dans le paragraphe [[Tout brancher ensemble|HowTo-xdebug#tout-brancher-ensemble]]    
+La configuration du module se fait par projet, le détail sera donné dans le paragraphe "[[tout brancher ensemble|HowTo-xdebug#tout-brancher-ensemble]]" plus bas.    
 
 ### Plugin atom _php-debug_
 #### Configuration
