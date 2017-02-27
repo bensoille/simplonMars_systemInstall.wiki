@@ -70,7 +70,7 @@ Pour le langage _php_, au sein d'_apache_, la fonctionnalité de debugger est fo
 * on ajoute à _php_ / _apache_ dans la VM un paquet qui tiendra lieu de client    
 * on ajoute à notre éditeur de texte un plugin qui tiendra lieu de serveur de debug    
 
- Ici le **[[serveur de debug|PHP#le-debugger-xdebug]]** (le plugin installé dans notre éditeur de texte sur la machine locale) reçoit des _messages_ depuis le module _xdebug_ installé sur le _php_ de la VM.    
+ Ici le serveur de debug (le plugin installé dans notre éditeur de texte sur la machine locale) reçoit des _messages_ depuis **[[le module _xdebug_ installé sur le _php_ de la VM|PHP#le-debugger-xdebug]]**.    
 
 Hélas, le serveur de debug est configuré globalement, ce qui oblige à une rigueur d'organisation des sources php de part et d'autre. Sinon, il faudra adapter le _path map_ à chaque switch d'un projet à l'autre.
 
