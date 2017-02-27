@@ -83,6 +83,22 @@ Un exemple de configuration est représenté par la capture ci-dessous :
 ![Réglage plugin atom php-debug](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/settingPluginAtomPhpDebug.png)
 
 ## Création du _VHOST_ dans le _apache_ de la VM
+Pour créer le nouveau _VHOST_ dans le _apache_ de la VM, on peut se reporter au [[HowTo dédié|HowTo-VHosts]].    
+
+Ici, le nom de domaine sur lequel on va monter notre _VHOST_ est **example.com**, et on va placer son _DocumentRoot_ sur _/var/www/example.com_.    
+On aboutit au fichier **`/etc/apache2/sites-available/example.com.conf`** suivant : 
+```apache
+<VirtualHost *:80>
+        ServerName example.com
+        ServerAlias www.example.com
+
+        DocumentRoot /var/www/example.com
+
+        ErrorLog ${APACHE_LOG_DIR}/example.com.error.log
+        CustomLog ${APACHE_LOG_DIR}/example.com.access.log combined
+</VirtualHost>
+```
+
 
 ## Tout brancher ensemble
 
