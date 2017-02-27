@@ -46,7 +46,7 @@ On pourrait examiner un `phpinfo()` pour retrouver les détails de la configurat
 ## Installation des outils locaux
 On a choisi l'éditeur de texte _Atom_, qui est configurable et open source. Il n'est pas disponible dans les dépôts d'ubuntu, il faut le charger depuis le site de l'éditeur : [https://atom.io/](https://atom.io/)    
 
-**Sur la machine locale**, on va augmenter l'éditeur de texte, pour qu'il fournisse les fonctionnalités de base d'un IDE. Voir [https://fr.wikipedia.org/wiki/Environnement_de_développement](la définition d'un IDE)    
+**Sur la machine locale**, on va augmenter l'éditeur de texte, pour qu'il fournisse les fonctionnalités de base d'un IDE. Voir [la définition d'un IDE sur wikipedia](https://fr.wikipedia.org/wiki/Environnement_de_développement)    
 
 ### Plugin atom _remote-sync_
 #### Configuration
