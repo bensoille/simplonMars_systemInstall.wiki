@@ -1,6 +1,7 @@
 # L'installation de l'environnement de développement complet
 
 ## Installation du paquet _php5-xdebug_ dans la VM
+Note : Les manipulations suivantes doivent être faites **dans la VM**
 On installe simplement le module _xdebug_ avec _apt_ : 
 ```
 sudo aptitude install php5-xdebug
@@ -23,6 +24,7 @@ Puis on redémarre _apache_ pour qu'il charge php avec notre module _xdebug_ con
 ```bash
 sudo service apache2 restart
 ```
+On pourrait examiner un `phpinfo()` pour voir les détails de la configuration de notre module _xdebug_
 
 ## Installation des outils locaux
 
