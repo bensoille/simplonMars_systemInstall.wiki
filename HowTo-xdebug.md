@@ -43,7 +43,10 @@ On a besoin de configurer le module pour permettre du débug à distance ; en ef
   ```
 
 On pourrait examiner un `phpinfo()` pour retrouver les détails de la configuration de notre module _xdebug_
-![Capture phpinfo avec xdebug](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/phpinfo-xdebug.png)
+![Capture phpinfo avec xdebug](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/phpinfo-xdebug.png)    
+
+A ce stade on aboutit au stack logiciel suivant **dans la VM** : 
+![Stack logiciel LAMP xdebug](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackLAMP-apachephpmysqlxdebug.jpg)
 
 ## Installation des outils locaux
 On a choisi l'éditeur de texte _Atom_, qui est configurable et open source. Il n'est pas disponible dans les dépôts d'ubuntu, il faut le charger depuis le site de l'éditeur : [https://atom.io/](https://atom.io/)    
