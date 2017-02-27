@@ -22,7 +22,7 @@ Quelques liens pour en savoir plus sur _xdebug_ sont donnés dans [[ce paragraph
 
 On a besoin de configurer le module pour permettre du débug à distance ; en effet, les sources php **testées** se trouvent physiquement dans la VM. Le serveur web _apache_ de la VM va devoir communiquer avec notre éditeur de texte local pour permettre le pas à pas. Le principe est expliqué grossièrement dans [[ce paragraphe|Home#ajout-dun-debugger-php]].    
 
-* Il faut ajouter des lignes au fichier _/etc/php5/apache2/conf.d/20-xdebug.ini_ , pour qu'il ressemble à ça :    
+* Il faut ajouter des lignes au fichier **`/etc/php5/apache2/conf.d/20-xdebug.ini`** , pour qu'il ressemble à ça :    
   ```ini
   zend_extension=xdebug.so
   xdebug.remote_enable=1
