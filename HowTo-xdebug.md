@@ -112,9 +112,16 @@ On aboutit au fichier **`/etc/apache2/sites-available/example.com.conf`** suivan
 Ce fichier étant fourni, **procédez à toutes les étapes décrites dans le [[HowTo dédié|HowTo-VHosts]]**    
 
 A ce stade, on aboutit au stack suivant, **dans la VM** : 
-![Définition vhosts avec xdebug](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackXDebugVhosts.jpg)
+![Définition vhosts avec xdebug](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackXDebugVhosts.jpg)    
+
+Et du point de vue de la machine locale, on a le stack suivant : 
+![Stack avant de tout brancher ensemble](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackVBoxXDebug-step2.jpg)
 
 
 ## Tout brancher ensemble
+Dans le dernier schéma, on constate qu'on a tout ce dont on a besoin, il reste juste à relier tout ceci ensemble : 
+* "brancher" le module _xdebug_ de la VM sur notre plugin _Atom php-debug_ ; au moyen d'un tunnel ssh reverse
+* configurer le plugin _php-debug_ pour lui fournir un _path map_ correct
+* configurer et tester le plugin _remote-sync_ pour s'assurer que ce dernier fonctionne
 
 ## Enjoy :)
