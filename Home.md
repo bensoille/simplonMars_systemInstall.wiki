@@ -1,5 +1,6 @@
-# L'installation d'un _LAMP_ dans une _VM_
-Il s'agit ici d'installer les logiciels / services nécessaires pour l'hébergement de multiples sites _web_. On choisit d'utiliser une machine virtuelle, et ainsi se rapprocher de l'architecture réseau typique d'un _cloud_
+# L'installation d'un environnement de développement sur _LAMP+xdebug_ dans une _VM_
+Il s'agit ici d'installer les logiciels / services nécessaires pour l'hébergement de multiples sites _web_. On choisit d'utiliser une machine virtuelle, et ainsi se rapprocher de l'architecture réseau typique d'un _cloud_.    
+On a besoin de permettre l'éxécution en pas à pas des scripts _PHP_.
 
 ## Le stack logiciel cible
 On se propose d'installer le stack logiciel nécessaire sur l'_OS_ **[[Debian|OS Debian]]**. Cet _OS_ inclut une foule d'outils qui seront utiles pour la gestion des briques logicielles (_apt_), la gestion des services (_sudo service_), ...
