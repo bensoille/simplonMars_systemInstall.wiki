@@ -61,6 +61,7 @@ On va créer, **sur la machine locale**, le dossier qui accueillera nos sources 
 ```bash
 mkdir ~/project_example.com
 ```
+NOTE : _mon home est ici /home/ben, le dossier sera créé à l'adresse /home/ben/project_example.com_    
 Et on va "donner" ce dossier à _Atom_, en tant que _dossier de projet_ ; dans _Atom_ menu 'file' -> 'add project folder', puis choisissez le dossier `project_example.com` créé ci-dessus dans votre _home_
 
 ### Plugin atom _remote-sync_
