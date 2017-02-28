@@ -204,4 +204,20 @@ Un exemple de réglage dans les settings du module (voir [[le paragraphe sur l'i
 ![example.com php-debug plugin setting](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/settingXdebugeExample.com.png)
 
 ## Enjoy :)
-Tout est prêt, nous pouvons commencer à :beetle: travailler en pas à pas et à éliminer les :bug:
+Tout est prêt, nous pouvons commencer à :beetle: travailler en pas à pas et à travailler sans :bug: bugs...    
+
+Il suffit maintenant de : 
+* allumer le debugger dans _atom_
+* placer un breakpoint 
+* pointer le browser de la machine locale vers notre site [http://www.example.com](http://www.example.com)
+* contrôler l'éxécution du script, directement dans _atom_
+
+### Allumer le debugger dans _atom_
+On clique le bouton en bas à droite de la fenêtre d'_atom_ pour ouvrir l'encart des outils de debug : 
+[https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/accessDebuggerToolsAtom.png](Access debugger tools php-debug in atom)
+On note la mention `Listening on port 9000...`
+
+### Placer un breakpoint
+On place un breakpoint sur une des premières lignes de notre script, pour que l'éxécution du script "fasse une pause" à cet endroit, en attendant qu'on agisse avec les outils de contrôle : 
+![creation nouveau breakpoint php-debug atom](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/newBreakpointAtom.png)
+On clique à l'endroit où se trouve le point bleu, et ça "allume" en vert le n° de ligne pour représenter le breakpoint.
