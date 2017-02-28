@@ -214,7 +214,7 @@ Il suffit maintenant de :
 
 ### Allumer le debugger dans _atom_
 On clique le bouton en bas à droite de la fenêtre d'_atom_ pour ouvrir l'encart des outils de debug : 
-[Access debugger tools php-debug in atom](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/accessDebuggerToolsAtom.png)
+![Access debugger tools php-debug in atom](Access debugger tools php-debug in atom)
 On note la mention `Listening on port 9000...`
 
 ### Placer un breakpoint
