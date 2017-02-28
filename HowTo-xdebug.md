@@ -200,5 +200,7 @@ La configuration du plugin _php-debug_ de _atom_ est globale, on doit la modifie
 * le chemin des sources **dans la VM** ; ici on est à **`/var/www/example/com`**
 * le chemin des sources versionnées par _git_ **sur le système hôte** ; on a créé un _dossier de projet_ à **`~/project_example.com`**
 
+Un exemple de réglage dans les settings du module (voir [[le paragraphe sur l'installation du plugin|HowTo-xdebug#configuration-1]]) : 
+![example.com php-debug plugin setting](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/settingXdebugeExample.com.png)
 
 ## Enjoy :)
