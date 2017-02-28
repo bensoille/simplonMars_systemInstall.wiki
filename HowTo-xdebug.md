@@ -190,7 +190,10 @@ Qu'on tue avec :
 ```bash
 kill 6212 6302
 ```
-Puis on remonte un tunnel tout neuf avec la commande `ssh -R` ci-dessus.
+Puis on remonte un tunnel tout neuf avec la commande `ssh -R` ci-dessus.    
+
+On aboutit à ce stade à l'architecture suivante, **du point de vue de la machine hôte** : 
+![Complete stack xdebug with ssh reverse tunnel](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/schemaStackVBoxXDebugVHostsSshTunnel.jpg)
 
 ### Configuration du _path map_ du plugin atom _php-debug_
 
