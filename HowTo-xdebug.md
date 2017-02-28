@@ -169,7 +169,9 @@ Lorsqu'on sauve le fichier, on voit un encart en bas de la fenêtre qui résume 
 On est assurés de **conserver des fichiers identiques de part et d'autre** : les fichiers édités dans _atom_ seront strictement identiques côté local et dans la VM.    
 
 ### Tunnel _ssh_ reverse
-On doit "brancher" le module _xdebug_ de la VM, qui envoie déjà des messages de debug, à notre plugin _atom php-debug_ en local.    
+**Le module _xdebug_ de la VM envoie déjà des messages de debug**, vers l'adresse locale 127.0.0.1, port 9000. Or aucun service n'est à l'écoute dans la VM à cette adresse et sur ce port.    
+**On doit "brancher" cette sortie du module _xdebug_ de la VM à notre plugin _atom php-debug_ en local**.    
+Ce plugin _Atom php-debug_, lui, écoute déjà lui aussi à l'adresse 127.0.0.1 de la machine locale, sur le port 9000.    
 On va monter un tunnel ssh reverse, initié depuis la machine locale, et qui permettra une communication **depuis le module _xdebug_ de la VM vers notre plugin _atom php-debug_**. C'est cette direction "sortante" du point de vue de la VM qui exige de monter un tunnel **reverse**.    
 
 On monte le tunnel dans un shell de la **machine locale** : 
