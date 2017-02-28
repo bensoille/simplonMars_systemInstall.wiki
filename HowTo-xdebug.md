@@ -178,7 +178,19 @@ On monte le tunnel dans un shell de la **machine locale** :
 ```bash
 ssh -N -f -R 9000:127.0.0.1:9000 simplon@example.com
 ```
+NOTE : dans le cas où le retour de cette commande ressemble à ` Warning: remote port forwarding failed for listen port 9000`, ça signifie qu'un tunnel similaire est déjà monté et occupe déjà le port 9000. Dans ce cas, on peut récupérer le(s) tunnel(s) en question avec un : 
+```bash
+ps aux|grep 9000
+ben       6212  0.0  0.0  44920   708 ?        Ss   14:07   0:00 ssh -N -f -R 9000:127.0.0.1:9000 simplon@example.com
+ben       6302  0.0  0.0  44920   708 ?        Ss   14:16   0:00 ssh -N -f -R 9000:127.0.0.1:9000 simplon@example.com
+ben       6322  0.0  0.0  14264   980 pts/1    S+   14:18   0:00 grep --color=auto 9000
+```
 
+Qu'on tue avec : 
+```bash
+kill 6212 6302
+```
+Puis on remonte un tunnel tout neuf avec la commande `ssh -R` ci-dessus.
 
 ### Configuration du _path map_ du plugin atom _php-debug_
 
