@@ -120,8 +120,14 @@ Et **du point de vue de la machine locale**, on a le stack suivant :
 
 ## Tout brancher ensemble
 Dans le dernier schéma, on constate qu'on a tout ce dont on a besoin, il reste juste à relier tout ceci ensemble : 
+* configurer et tester le plugin _remote-sync_ pour s'assurer que ce dernier fonctionne
 * "brancher" le module _xdebug_ de la VM sur notre plugin _Atom php-debug_ ; au moyen d'un tunnel ssh reverse
 * configurer le plugin _php-debug_ pour lui fournir un _path map_ correct
-* configurer et tester le plugin _remote-sync_ pour s'assurer que ce dernier fonctionne
+
+### Configuration et test de la duplication de sources
+
+### Tunnel _ssh_ reverse
+
+### Configuration du _path map_ du plugin atom _php-debug_
 
 ## Enjoy :)
