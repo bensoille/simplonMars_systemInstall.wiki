@@ -135,6 +135,18 @@ Il s'agit maintenant de régler le plugin _atom_ _remote-sync_ pour qu'il envoie
 
 ![remote sync setting menu access](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/settingRemoteSyncMenu.png)
 
+On configure **le dossier** avec les informations qu'on a utilisées tout au long de ces _HowTos_ : 
+* on envoie les fichiers dans la VM via **scp**
+* le hostname est **example.com**, la machine locale pense que ce nom de domaine pointe vers l'IP de notre VM grâce à la ligne ajoutée dans le fichier local `/etc/hosts`
+* le **port 22** est utilisé par défaut pour scp et ssh
+* le **target directory** est **`/var/www/example.com`**, il s'agit du _DocumentRoot_ du _vhost_ qu'on a créé dans le _apache_ de la VM
+* le **username** est **simplon**, c'est l'utilisateur ssh qui a les droits d'écriture sur les fichiers côté VM
+* on utilise un **password**, qui est **simplon** comme pour l'user ssh habituel. En fait on utilise précisément cet utilisateur ssh, puisque scp est un outil fourni par ssh. On pourrait utiliser une clé au lieu d'un mot de passe
+* on **coche la checkbox uploadOnSave**, ce qui permettra au plugin de réagir à chaque écriture sur un fichier
+
+![Remote sync plugin configuration details](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/settingRemoteSyncDetails.png)
+
+Et on teste que cette configuration fonctionne :     
 
 ### Tunnel _ssh_ reverse
 
