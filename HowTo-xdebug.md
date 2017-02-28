@@ -146,7 +146,22 @@ On configure **le dossier** avec les informations qu'on a utilisées tout au lon
 
 ![Remote sync plugin configuration details](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/settingRemoteSyncDetails.png)
 
-Et on teste que cette configuration fonctionne :     
+On sauve et on teste que cette configuration fonctionne en créant un nouveau fichier `index.php` à la racine de notre dossier de sources locales :     
+![atom folder new file access menu](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/newFileAccessMenu.png)
+
+Ce fichier _php_ contiendrait le code suivant, pour tester : 
+```php
+<?php
+
+$collector = '' ;
+
+foreach($_SERVER as $key=>$value) {
+  $collector .= $key . ' -> ' . $value . "\n" ;
+}
+
+echo $collector ;
+
+```
 
 ### Tunnel _ssh_ reverse
 
