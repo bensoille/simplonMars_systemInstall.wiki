@@ -112,6 +112,7 @@ On aboutit au fichier **`/etc/apache2/sites-available/example.com.conf`** suivan
 </VirtualHost>
 ```
 Ce fichier étant fourni, **procédez à toutes les étapes décrites dans le [[HowTo dédié|HowTo-VHosts]]**    
+On a bien sûr activé le site avec un `sudo a2ensite example.com.conf` et rechargé apache par un `sudo service apache2 restart`, conformément au [[HowTo dédié|HowTo-VHosts]].
 
 A ce stade, on aboutit au stack suivant, **dans la VM** : 
 ![Définition vhosts avec xdebug](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackXDebugVhosts.jpg)    
