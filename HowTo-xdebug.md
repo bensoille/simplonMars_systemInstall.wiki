@@ -196,5 +196,9 @@ On aboutit à ce stade à l'architecture suivante, **du point de vue de la machi
 ![Complete stack xdebug with ssh reverse tunnel](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/schemaStackVBoxXDebugVHostsSshTunnel.jpg)
 
 ### Configuration du _path map_ du plugin atom _php-debug_
+La configuration du plugin _php-debug_ de _atom_ est globale, on doit la modifier pour refléter l'architecture actuelle. On doit renseigner la correspondance entre : 
+* le chemin des sources **dans la VM** ; ici on est à **`/var/www/example/com`**
+* le chemin des sources versionnées par _git_ **sur le système hôte** ; on a créé un _dossier de projet_ à **`~/project_example.com`**
+
 
 ## Enjoy :)
