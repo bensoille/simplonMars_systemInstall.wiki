@@ -221,3 +221,16 @@ On note la mention `Listening on port 9000...`
 On place un breakpoint sur une des premières lignes de notre script, pour que l'éxécution du script "fasse une pause" à cet endroit, en attendant qu'on agisse avec les outils de contrôle : 
 ![creation nouveau breakpoint php-debug atom](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/newBreakpointAtom.png)
 On clique à l'endroit où se trouve le point bleu, et ça "allume" en vert le n° de ligne pour représenter le breakpoint.
+
+### On pointe le browser vers le site web
+On utilise son browser préféré **sur la machine locale** pour accéder au site web qu'on a monté sur _example.com_.    
+On pointe donc son browser vers [http://www.example.com](http://www.example.com)    
+La page ne répond pas, et c'est normal : **le script est en pause à l'endroit du breakpoint** et attend une instruction (continuer, step in, step out, stop, ...).
+
+### On est enfin en pas à pas !!!
+On voit dans _atom_ que le script est en pause à la ligne de notre breakpoint ; elle a un fond vert foncé : 
+![Atom plugin php debug control during execution](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/atomPhpDebugControl.png)
+On peut inspecter les variables dans le cadre _Context_, par exemple les _SuperGlobals_.    
+
+On peut éxécuter pas à pas le script en cliquant le bouton _Step over_ par exemple, et voir la varialbe $collector se remplir à chaque itération de la boucle : 
+![Atom plugin php debug control 2](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/atomPhpDebugControl2.png)
