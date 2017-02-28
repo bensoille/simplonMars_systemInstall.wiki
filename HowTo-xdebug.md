@@ -57,12 +57,13 @@ On a choisi l'éditeur de texte _Atom_, qui est configurable et open source. Il 
 Pour l'installation des plugins _Atom_, on va utiliser l'outil disponible dans _Atom_ lui-même, accessible via le menu 'Edit' -> 'Préférences' , puis l'onglet 'Install' à gauche de la fenêtre 'Settings' qui s'est ouverte. 
 
 ### Nouveau dossier de _projet_
-On va créer, **sur la machine locale**, le dossier qui accueillera nos sources _php_ qui seront versionnées par _git_ : 
-```bash
-mkdir ~/project_example.com
-```
-NOTE : mon home est ici _`/home/ben`_, le dossier sera créé à l'adresse _`/home/ben/project_example.com`_    
-Et on va "donner" ce dossier à _Atom_, en tant que _dossier de projet_ ; dans _Atom_ menu 'file' -> 'add project folder', puis choisissez le dossier `project_example.com` créé ci-dessus dans votre _home_
+* On va créer, **sur la machine locale**, le dossier qui accueillera nos sources _php_ qui seront versionnées par _git_ : 
+  ```bash
+  mkdir ~/project_example.com
+  ```
+  NOTE : mon home est ici _`/home/ben`_, le dossier sera créé à l'adresse _`/home/ben/project_example.com`_    
+
+* Et on va "donner" ce dossier à _Atom_, en tant que _dossier de projet_ ; dans _Atom_ menu 'file' -> 'add project folder', puis choisissez le dossier `project_example.com` créé ci-dessus dans votre _home_
 
 ### Plugin atom _remote-sync_
 Ce plugin va se charger de la synchronisation des sources _php_ entre notre copie locale (versionnée par _git_), et la copie "testée" qui est servie par le _apache_ de la VM. Le principe est brièvement expliqué [[dans ce paragraphe|Home#ajout-dun-procédé-de-duplication-des-sources]]    
