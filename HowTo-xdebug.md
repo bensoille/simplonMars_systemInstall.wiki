@@ -203,7 +203,7 @@ La configuration du plugin _php-debug_ de _atom_ est globale, on doit la modifie
 Un exemple de réglage dans les settings du module (voir [[le paragraphe sur l'installation du plugin|HowTo-xdebug#configuration-1]]) : 
 ![example.com php-debug plugin setting](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/settingXdebugeExample.com.png)
 
-## Enjoy :)
+## Y'a plus qu'à
 Tout est prêt, nous pouvons commencer à :beetle: travailler en pas à pas et à travailler sans :bug: bugs...    
 
 Il suffit maintenant de : 
@@ -236,3 +236,11 @@ On peut éxécuter pas à pas le script en cliquant le bouton _Step over_ par ex
 ![Atom plugin php debug control 2](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/atomPhpDebugControl2.png)
 
 Le bouton _Step over_ éxécute la ligne en cours et pause à la suivante, alors que le bouton _Continue_ "déroule" le script jusqu'au prochain breakpoint rencontré.
+
+## :palm_tree: Enjoy !! :palm_tree:
+Vous avez maintenant une environnement professionnel de développement qui présente une foule d'avantages : 
+* vous travaillez directement sur le nom de domaine final, ça vous fera gagner du temps lors de déploiements de _wordpress_, par exemple...
+* vous ne gérez à la main QUE la copie des sources sur votre machine locale. C'est cette copie qui est versionnée avec _git_, si la VM flambe c'est pas grave.
+* vous développez les nouvelles fonctionnalités hors internet. La VM n'est accessible QUE depuis votre machine locale
+* vous développez vos scripts en les testant dans un debugger : vous avez la maîtrise fine des ressources de vos scripts
+* ...
