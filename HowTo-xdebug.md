@@ -156,7 +156,7 @@ Ce fichier _php_ contiendrait le code suivant, pour tester :
 $collector = '' ;
 
 foreach($_SERVER as $key=>$value) {
-  $collector .= $key . ' -> ' . $value . "\n" ;
+  $collector .= $key . ' -> ' . $value . "<br />\n" ;
 }
 
 echo $collector ;
@@ -169,6 +169,14 @@ Lorsqu'on sauve le fichier, on voit un encart en bas de la fenêtre qui résume 
 On est assurés de **conserver des fichiers identiques de part et d'autre** : les fichiers édités dans _atom_ seront strictement identiques côté local et dans la VM.    
 
 ### Tunnel _ssh_ reverse
+On doit "brancher" le module _xdebug_ de la VM, qui envoie déjà des messages de debug, à notre plugin _atom php-debug_ en local.    
+On va monter un tunnel ssh reverse, initié depuis la machine locale, et qui permettra une communication **depuis le module _xdebug_ de la VM vers notre plugin _atom php-debug_**. C'est cette direction "sortante" du point de vue de la VM qui exige de monter un tunnel **reverse**.    
+
+On monte le tunnel dans un shell de la **machine locale** : 
+```bash
+ssh -N -f -R 9000:127.0.0.1:9000 simplon@example.com
+```
+
 
 ### Configuration du _path map_ du plugin atom _php-debug_
 
