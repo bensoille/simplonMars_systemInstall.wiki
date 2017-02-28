@@ -197,7 +197,7 @@ On aboutit à ce stade à l'architecture suivante, **du point de vue de la machi
 
 ### Configuration du _path map_ du plugin atom _php-debug_
 La configuration du plugin _php-debug_ de _atom_ est globale, on doit la modifier pour refléter l'architecture actuelle. On doit renseigner la correspondance entre : 
-* le chemin des sources **dans la VM** ; ici on est à **`/var/www/example/com`**
+* le chemin des sources **dans la VM** ; ici le _DocumentRoot_ est sur **`/var/www/example/com`**
 * le chemin des sources versionnées par _git_ **sur le système hôte** ; on a créé un _dossier de projet_ à **`~/project_example.com`**
 
 Un exemple de réglage dans les settings du module (voir [[le paragraphe sur l'installation du plugin|HowTo-xdebug#configuration-1]]) : 
