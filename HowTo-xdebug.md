@@ -243,4 +243,6 @@ Vous avez maintenant une environnement professionnel de développement qui prés
 * vous ne gérez à la main QUE la copie des sources sur votre machine locale. C'est cette copie qui est versionnée avec _git_, si la VM flambe c'est pas grave.
 * vous développez les nouvelles fonctionnalités hors internet. La VM n'est accessible QUE depuis votre machine locale
 * vous développez vos scripts en les testant dans un debugger : vous avez la maîtrise fine des ressources de vos scripts
+* on peut imaginer utiliser _vagrant_ ([https://www.vagrantup.com/](https://www.vagrantup.com/)) pour déployer très facilement des environnements similaires
+* la liste est longue...
 * ...
