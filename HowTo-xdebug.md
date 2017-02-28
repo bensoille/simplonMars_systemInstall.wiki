@@ -234,3 +234,5 @@ On peut inspecter les variables dans le cadre _Context_, par exemple les _SuperG
 
 On peut éxécuter pas à pas le script en cliquant le bouton _Step over_ par exemple, et voir la varialbe $collector se remplir à chaque itération de la boucle : 
 ![Atom plugin php debug control 2](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/atomPhpDebugControl2.png)
+
+Le bouton _Step over_ éxécute la ligne en cours et pause à la suivante, alors que le bouton _Continue_ "déroule" le script jusqu'au prochain breakpoint rencontré.
