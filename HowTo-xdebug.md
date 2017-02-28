@@ -127,9 +127,9 @@ Dans le dernier schéma, on constate qu'on a tout ce dont on a besoin, il reste 
 * configurer le plugin _php-debug_ pour lui fournir un _path map_ correct
 
 ### Configuration et test de la duplication de sources
-On a créé précédemment dans _Atom_ un nouveau _dossier de projet_, qui se trouve physisuement sur notre machine locale. On avait créé le **dossier local `~/project_example.com`** .    
+On a créé précédemment dans _Atom_ un nouveau _dossier de projet_, qui se trouve physiquement sur notre machine locale. On avait créé le **dossier local `~/project_example.com`** .    
 
-D'autre part, on a défini un nouveau _vhost_ dans le _apache_ de la VM, dont le _DocumentRoot_ a été placé **sur la VM à `/var/www/example.com`**.    
+D'autre part, on a défini un nouveau _vhost_ dans le _apache_ de la VM, dont le _DocumentRoot_ a été placé **sur la VM à `/var/www/example.com`**. Et le dossier créé avec les bons droits dans la VM, évidemment...    
 
 Il s'agit maintenant de régler le plugin _atom_ _remote-sync_ pour qu'il envoie une copie du fichier à chaque modification locale, automatiquement au bon endroit. Ce réglage est fait une fois pour toutes, via un clic droit sur le _dossier de projet_ dans la liste à gauche de la fenêtre d' _atom_ : 
 
