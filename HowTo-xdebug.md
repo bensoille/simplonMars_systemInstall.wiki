@@ -204,3 +204,4 @@ Un exemple de réglage dans les settings du module (voir [[le paragraphe sur l'i
 ![example.com php-debug plugin setting](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/settingXdebugeExample.com.png)
 
 ## Enjoy :)
+Tout est prêt, nous pouvons commencer à :beetle: travailler en pas à pas et à éliminer les :bug:
