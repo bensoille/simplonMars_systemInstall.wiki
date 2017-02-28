@@ -241,7 +241,7 @@ Le bouton _Step over_ éxécute la ligne en cours et pause à la suivante, alors
 ## :palm_tree: Enjoy !! :palm_tree:
 ![Schéma stack total](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/schemaStackXDebug.jpg)
 
-Vous avez maintenant une environnement professionnel de développement qui présente une foule d'avantages : 
+Vous maîtrisez maintenant un environnement professionnel de développement qui présente une foule d'avantages : 
 * vous travaillez directement sur le nom de domaine final, ça vous fera gagner du temps lors de déploiements de _wordpress_, par exemple...
 * vous ne gérez à la main QUE la copie des sources sur votre machine locale. C'est cette copie qui est versionnée avec _git_, si la VM flambe c'est pas grave.
 * vous développez les nouvelles fonctionnalités hors internet. La VM n'est accessible QUE depuis votre machine locale
