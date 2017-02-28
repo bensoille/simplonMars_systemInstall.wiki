@@ -114,7 +114,7 @@ Ce fichier étant fourni, **procédez à toutes les étapes décrites dans le [[
 A ce stade, on aboutit au stack suivant, **dans la VM** : 
 ![Définition vhosts avec xdebug](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackXDebugVhosts.jpg)    
 
-Et du point de vue de la machine locale, on a le stack suivant : 
+Et **du point de vue de la machine locale**, on a le stack suivant : 
 ![Stack avant de tout brancher ensemble](https://github.com/bensoille/simplonMars_systemInstall_W09-10-11/blob/master/images/schemaStackVBoxXDebug-step2.jpg)
 
 
