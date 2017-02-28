@@ -163,6 +163,11 @@ echo $collector ;
 
 ```
 
+Lorsqu'on sauve le fichier, on voit un encart en bas de la fenêtre qui résume l'action de la synchro des sources : 
+![Remote sync atom plugin action result on save](https://github.com/bensoille/simplonMars_systemInstall/blob/master/images/atomPluginRemoteSyncResult.png)
+
+On est assurés de **conserver des fichiers identiques de part et d'autre** : les fichiers édités dans _atom_ seront strictement identiques côté local et dans la VM.    
+
 ### Tunnel _ssh_ reverse
 
 ### Configuration du _path map_ du plugin atom _php-debug_
