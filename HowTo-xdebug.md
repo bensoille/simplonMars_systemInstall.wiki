@@ -98,7 +98,7 @@ On aboutit à ce stade à l'architecture logicielle suivante **du point de vue d
 ## Création du _VHOST_ dans le _apache_ de la VM
 Pour créer le nouveau _VHOST_ dans le _apache_ de la VM, on peut se reporter au [[HowTo dédié|HowTo-VHosts]].    
 
-Ici, le nom de domaine sur lequel on va monter notre _VHOST_ est **example.com**, et on va placer son _DocumentRoot_ sur _/var/www/example.com_.    
+Ici, le nom de domaine sur lequel on va monter notre _VHOST_ est **example.com**, et on va placer son _DocumentRoot_ sur `/var/www/example.com`.    
 On aboutit au fichier **`/etc/apache2/sites-available/example.com.conf`** suivant : 
 ```apache
 <VirtualHost *:80>
